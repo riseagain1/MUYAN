@@ -16,7 +16,11 @@
 
 > 请读这份衍本。先检查它需要的能力。条件满足的话，用 entry.opening 里的原话开场，等我回复后再按 entry.instructions 继续。
 
+### 也可以直接发一张卡
 
+[保存《深空邮局》PNG 原图](cards/deep-space-mail-1.0.0.png)，发给能读二维码、能访问链接的 AI。核对来源，回复「开始」。如果它无法读取链接，就直接上传上表中的作品文件。
+
+<a href="cards/deep-space-mail-1.0.0.png"><img alt="深空邮局 · 衍本引用卡" width="320" src="cards/deep-space-mail-1.0.0.png"></a>
 
 ## 衍本 0.1　公开草案
 
