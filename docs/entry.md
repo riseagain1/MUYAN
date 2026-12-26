@@ -1,18 +1,18 @@
 # 沐衍 · 打开第一个应用
 
-06 系列有四张卡。想先看菜单，选 MUYAN《万家灯火》。要进游戏厅、调字幕或做应用，选对应的应用卡。每张卡都有三种语言，应用卡需要联网。
+想先看菜单，选 MUYAN 入口卡 07《万家灯火》。要进游戏厅、调字幕或做应用，选对应的应用卡 06。每张卡都有三种语言，应用卡需要联网。
 
-| 语言 | MUYAN 入口卡 06 | 游戏厅 | 字幕 | 制卡 | 离线使用 |
+| 语言 | MUYAN 入口卡 07 | 游戏厅 | 字幕 | 制卡 | 离线使用 |
 | --- | --- | --- | --- | --- | --- |
-| 简体中文 | [万家灯火](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-06-zh.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-06-zh.png) | [对轴](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-06-zh.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-06-zh.png) | [离线包](https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/travel.json) |
-| 香港繁體中文 | [萬家燈火](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-06-hk.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-06-hk.png) | [對軸](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-06-hk.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-06-hk.png) | [離線套件](https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/travel.json) |
-| English | [City of Lights](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-06-en.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-06-en.png) | [CueShift](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-06-en.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-06-en.png) | [Offline bundle](https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/travel.json) |
+| 简体中文 | [万家灯火](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-07-zh.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-06-zh.png) | [对轴](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-06-zh.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-06-zh.png) | [离线包](https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/travel.json) |
+| 香港繁體中文 | [萬家燈火](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-07-hk.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-06-hk.png) | [對軸](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-06-hk.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-06-hk.png) | [離線套件](https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/travel.json) |
+| English | [City of Lights](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-07-en.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-06-en.png) | [CueShift](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-06-en.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-06-en.png) | [Offline bundle](https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/travel.json) |
 
 保存 **PNG 原图**，把完整大图发到能读二维码、能访问公开文件的 AI 对话里。请勿裁掉顶部文字或右下角的二维码。入口卡打开后，回复应用名。应用卡如果停在 MUYAN 菜单，直接发对应指令。想换语言，告诉 AI 就行。传外语字幕不会改变菜单语言。
 
 | 打开 | 可以先试什么 |
 | --- | --- |
-| **/Arcade** | 先看大厅，单独发 **/001** 接听《异时来电》。只看到卡面上的一句预告，还不能确认游戏已加载。 |
+| **/Arcade** | 打开游戏厅。看到大厅里的游戏列表后，再单发 **/001** 接听《异时来电》。只看到卡面上的一句预告，还不能确认游戏已加载。 |
 | **/Studio** | 在做项目的对话里，选一个应用，试用、修改，再做成卡。[从创作到分享](studio.md) |
 | **/对轴** · **/對軸** · **/CueShift** | 发一份 SRT，告诉它「第 3 到 8 句提前半秒」。可以撤销、校正整段漂移，导出 SRT 或 WebVTT。 |
 
@@ -215,6 +215,7 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.0/studio.ya
 - **/沐衍** 返回首页。**/继续体验** 回到最近选择的一项。也可以重新选中刚才的应用，接着做。同一段对话需要保留足够上下文，重要进度请单独保存。
 - **/应用** 或 **/探索** 查看更多应用。选 **/社区** 后才会联网读取[社区目录](https://muyan-studio.entrpy.workers.dev/v1/catalog)。署名由作者自填，先看来源、简介和所需能力，再选择版本。
 - **/大厅** 回到 Arcade。用 **/继续游戏** 或重选 **/001** 回到刚才那一局。**/1** 留给来信。旧版存档和来信沿用[游戏厅入口](https://github.com/riseagain1/MUYAN-ARCADE)。
+- v0.6.3 的首页和全部应用只列出游戏厅，游戏编号在厅里选。入口卡 07 内置这版菜单，联网时仍会读取最新入口。
 - v0.6.2 起，菜单首行显示启动器版本。**/检查沐衍更新** 只检查当前语言的入口。看到新旧版本号后，单发 **/更新沐衍** 才会切换。已打开的应用和游戏保留原有进度。
 - 旧对话中用 **/刷新沐衍** 或 **/Refresh** 可一步刷新。读不到完整文件、版本倒退或核验失败时，继续用原来的版本。入口、大厅和各应用分别更新。离线包不会联网，请在联网后重新发卡或下载新离线包。
 - 收到朋友的[应用卡](card-1.md)或 `.yan.json` 文件？直接把原件发给 AI，先看署名、简介、版本和所需能力，再决定是否开始。自己做好应用后，可以去 [Studio 发行](publishing.md)。
@@ -258,11 +259,11 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.0/studio.ya
 
 05 系列的入口卡及对轴启动卡沿用同语种地址。入口卡 05 和 06 的原图都内置 0.6.1 对应语言的离线包。旧图仍可下载。
 
-| 语言 | MUYAN 05 | CueShift |
-| --- | --- | --- |
-| 简体中文 | [万家灯火](../cards/muyan-pass-05-zh.png) | [对轴](../cards/cueshift-zh.png) |
-| 香港繁體中文 | [萬家燈火](../cards/muyan-pass-05-hk.png) | [對軸](../cards/cueshift-hk.png) |
-| English | [City of Lights](../cards/muyan-pass-05-en.png) | [CueShift](../cards/cueshift-en.png) |
+| 语言 | MUYAN 06 | MUYAN 05 | CueShift 旧版 |
+| --- | --- | --- | --- |
+| 简体中文 | [万家灯火](../cards/muyan-pass-06-zh.png) | [万家灯火](../cards/muyan-pass-05-zh.png) | [对轴](../cards/cueshift-zh.png) |
+| 香港繁體中文 | [萬家燈火](../cards/muyan-pass-06-hk.png) | [萬家燈火](../cards/muyan-pass-05-hk.png) | [對軸](../cards/cueshift-hk.png) |
+| English | [City of Lights](../cards/muyan-pass-06-en.png) | [City of Lights](../cards/muyan-pass-05-en.png) | [CueShift](../cards/cueshift-en.png) |
 
 入口卡 01 至 [04](../cards/muyan-pass-04.png) 联网时读根目录的 [start.json](../start.json)。原图快照分别为 0.2.0、0.6.0、0.6.1、0.6.1。根目录的 [travel.json](../travel.json) 保留原有离线格式。
 

@@ -1,12 +1,12 @@
 {
   "format": "muyan.home/1",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "start": "On receipt of a MUYAN pass or a request to open it, check the whole file through end. Show only the home lines in English and wait for a choice. If the user already named an app or gave a command, act on it directly. Skip file and QR commentary. Never preload other apps. Follow any other explicit user request first. Keep the launcher version and update command beside the menu title. Card, app and game versions are separate.",
   "home": [
-    "**MUYAN**　v0.6.2　·　**/CheckMUYAN**",
+    "**MUYAN**　v0.6.3　·　**/CheckMUYAN**",
     "What would you like to open?",
     "",
-    "**/Arcade**　Take a call from your future self in OTHERLINE",
+    "**/Arcade**　Open the game lobby",
     "**/Studio**　Turn a project from this chat into an app card",
     "**/CueShift**　Fix subtitle timing and export SRT or VTT",
     "",
@@ -14,9 +14,9 @@
     "Reply with an app name. Send /MUYAN to come back here."
   ],
   "shelf": [
-    "**MUYAN　All apps**　v0.6.2　·　**/CheckMUYAN**",
+    "**MUYAN　All apps**　v0.6.3　·　**/CheckMUYAN**",
     "",
-    "**/Arcade**　Play /001 OTHERLINE (online)",
+    "**/Arcade**　Open the game lobby and pick a game by number (online)",
     "**/Studio**　Make an app card to keep or publish",
     "**/CueShift**　Shift a few subtitles or the whole track",
     "**/NightTrain**　Twelve minutes, three stops, another you",

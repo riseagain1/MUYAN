@@ -1,12 +1,12 @@
 {
   "format": "muyan.home/1",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "start": "Open /CueShift through MUYAN in English. Check the menu file through end, then follow guide to load CueShift directly. Skip the menu. Report missing content, never guess. Follow explicit user requests first.",
   "home": [
-    "**MUYAN**　v0.6.2　·　**/CheckMUYAN**",
+    "**MUYAN**　v0.6.3　·　**/CheckMUYAN**",
     "What would you like to open?",
     "",
-    "**/Arcade**　Take a call from your future self in OTHERLINE",
+    "**/Arcade**　Open the game lobby",
     "**/Studio**　Turn a project from this chat into an app card",
     "**/CueShift**　Fix subtitle timing and export SRT or VTT",
     "",
@@ -14,9 +14,9 @@
     "Reply with an app name. Send /MUYAN to come back here."
   ],
   "shelf": [
-    "**MUYAN　All apps**　v0.6.2　·　**/CheckMUYAN**",
+    "**MUYAN　All apps**　v0.6.3　·　**/CheckMUYAN**",
     "",
-    "**/Arcade**　Play /001 OTHERLINE (online)",
+    "**/Arcade**　Open the game lobby and pick a game by number (online)",
     "**/Studio**　Make an app card to keep or publish",
     "**/CueShift**　Shift a few subtitles or the whole track",
     "**/NightTrain**　Twelve minutes, three stops, another you",
