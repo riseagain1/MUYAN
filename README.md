@@ -5,10 +5,10 @@
 用 Arcade 接一通来自未来的电话，用对轴修好一段字幕，或者把你和 AI 一起做的工具交给 Studio，印成一张朋友也能用的卡。
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-03.png"><img alt="MUYAN 沐衍 · 入口卡 03。把整张图发给 AI，打开 Arcade、Studio 或对轴。" width="520" src="cards/muyan-pass-03.png"></a>
+<a href="https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-04.png"><img alt="MUYAN 沐衍 · 入口卡 04《万家灯火》。把整张图发给 AI，打开 Arcade、Studio 或对轴。" width="520" src="cards/muyan-pass-04.png"></a>
 </p>
 
-**[保存入口卡原图](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-03.png)**　·　[取离线包](travel.json)　·　[查看使用说明](docs/entry.md)
+**[保存入口卡原图](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-04.png)**　·　[取离线包](travel.json)　·　[查看使用说明](docs/entry.md)
 
 把原图发到能读图、能访问公开文件的对话里。等它显示首页，回复应用名。知道要用哪个？随图发一条指令就能直达。
 
@@ -22,9 +22,9 @@
 
 ## 让朋友用自己的材料试一次
 
-假设你修好了采访的字幕，朋友也想用。把[对轴卡](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift.png)发给他。他上传自己的字幕，告诉 AI 偏了多少。你的视频、台词和聊天都留在你这里。
+假设你修好了采访的字幕，朋友也想用。把[对轴启动卡](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift.png)发给他。他把图发给自己的 AI，就能直接打开对轴，再传自己的字幕，告诉它偏了多少。你的视频、台词和聊天都留在你这里。
 
-如果 AI 读不出卡，直接发[对轴应用文件](https://raw.githubusercontent.com/riseagain1/CueShift/fc96ce56d017f110c3b1f08335cdb094ad0432c1/releases/1.0.0/cueshift.yan.json)。规则和示例都在 [CueShift 开源仓库](https://github.com/riseagain1/CueShift)。需要精确处理长字幕，可以用[网页版对轴](https://muyanlabs.com/products/muyan/#cueshift)在本机操作。附件、计算和联网能力由所用的 AI 提供。
+这张卡需要联网。二维码告诉沐衍打开哪款应用，完整规则保存在对轴自己的仓库里。AI 停在沐衍首页时，回复 **/CueShift**。无法联网时可以直接发[对轴应用文件](https://raw.githubusercontent.com/riseagain1/CueShift/fc96ce56d017f110c3b1f08335cdb094ad0432c1/releases/1.0.0/cueshift.yan.json)。规则和示例都在 [CueShift 开源仓库](https://github.com/riseagain1/CueShift)。需要精确处理长字幕，可以用[网页版对轴](https://muyanlabs.com/products/muyan/#cueshift)在本机操作。附件、计算和联网能力由所用的 AI 提供。
 
 ## 做一张自己的卡
 
@@ -49,9 +49,11 @@
 
 <details><summary>旧卡、离线使用与开发资料</summary>
 
-[入口卡 01](cards/muyan-pass-01.png)、[02](cards/muyan-pass-02.png) 和 [03](cards/muyan-pass-03.png) 在线都读取[当前菜单](start.json)。已打开的对话可用 **/刷新沐衍** 检查更新。旧票、私人存档和来信继续由 Arcade 处理。
+[入口卡 01](cards/muyan-pass-01.png)、[02](cards/muyan-pass-02.png)、[03](cards/muyan-pass-03.png) 和 [04](cards/muyan-pass-04.png) 在线都读取[当前菜单](start.json)。已打开的对话可用 **/刷新沐衍** 检查更新。旧票、私人存档和来信继续由 Arcade 处理。
 
-原图内置离线快照，01 为 0.2.0，02 为 0.6.0，03 为 0.6.1。截图可能丢失快照。能读文件的 AI 也可以直接接收[离线包](travel.json)，使用对轴、Studio 的本地功能和上面四个应用。Arcade、社区和公开发行需要联网。
+沐衍入口卡原图内置离线快照，01 为 0.2.0，02 为 0.6.0，03 和 04 都是 0.6.1。截图可能丢失快照。能读文件的 AI 也可以直接接收[离线包](travel.json)，使用对轴、Studio 的本地功能和上面四个应用。Arcade、社区和公开发行需要联网。
+
+旧版[对轴双码卡](cards/archive/cueshift-my1-1.0.0.png)保留在归档中，仍可按 [MY1 离线卡](docs/card-1.md)读取。
 
 底层的衍本格式用于存储应用的身份、开场和规则。[格式草案](docs/yan-0.1.md) · [Schema](schemas/yan-0.1.schema.json) · [作品卡读取](docs/card-1.md) · [文件摘要](SHA256SUMS) · [版本存档](releases/) · [早期制卡机](studio/MUYAN-Studio.html)
 
@@ -65,7 +67,7 @@
 
 ## English
 
-Send the [original MUYAN pass](cards/muyan-pass-03.png) to an AI that can read images and fetch public files. Open **/Arcade** to play OTHERLINE, **/Studio** to package a project, or [**/CueShift**](https://github.com/riseagain1/CueShift) to retime subtitles. For an English game menu, use the [standalone Arcade pass](https://riseagain1.github.io/MUYAN-ARCADE/?lang=en#pass). A [browser version of CueShift](https://muyanlabs.com/en/products/muyan/#cueshift) can process SRT files locally.
+Send the [original MUYAN pass](cards/muyan-pass-04.png) to an AI that can read images and fetch public files. Open **/Arcade** to play OTHERLINE, **/Studio** to package a project, or [**/CueShift**](https://github.com/riseagain1/CueShift) to retime subtitles. The [CueShift shortcut](cards/cueshift.png) opens the app through MUYAN and needs an internet connection. For an English game menu, use the [standalone Arcade pass](https://riseagain1.github.io/MUYAN-ARCADE/?lang=en#pass). A [browser version of CueShift](https://muyanlabs.com/en/products/muyan/#cueshift) can process SRT files locally.
 
 In Studio, use **/发行** to get the app file. Select it on the [publishing page](https://muyan-studio.entrpy.workers.dev/#publish), review the full text and confirm publication. After verification the browser downloads your card. Anyone can copy a public app. Keep the encrypted management file and password separately for future updates or removal.
 
