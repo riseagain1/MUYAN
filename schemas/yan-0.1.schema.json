@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:muyan:yan:schema:0.1",
+  "title": "Yan · 衍本 0.1",
+  "description": "A portable, self-contained conversational work. No category, credentials, chat transcript or player state.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "id", "version", "title", "creator", "language", "summary", "requires", "entry"],
+  "properties": {
+    "format": { "const": "muyan.yan/0.1" },
+    "id": {
+      "type": "string",
+      "maxLength": 120,
+      "pattern": "^[a-z][a-z0-9]*(?:-[a-z0-9]+)*(?:\\.[a-z][a-z0-9]*(?:-[a-z0-9]+)*)+(?![\\s\\S])"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(?:0|[1-9][0-9]{0,8})\\.(?:0|[1-9][0-9]{0,8})\\.(?:0|[1-9][0-9]{0,8})(?![\\s\\S])"
+    },
+    "title": { "$ref": "#/$defs/label", "maxLength": 120 },
+    "creator": { "$ref": "#/$defs/label", "maxLength": 120 },
+    "language": {
+      "type": "string",
+      "maxLength": 35,
+      "pattern": "^[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-(?:[A-Z]{2}|[0-9]{3}))?(?![\\s\\S])"
+    },
+    "summary": { "$ref": "#/$defs/label", "maxLength": 500 },
+    "requires": {
+      "type": "array",
+      "description": "Required host capabilities. No grants or authorizations.",
+      "minItems": 1,
+      "maxItems": 5,
+      "uniqueItems": true,
+      "contains": { "const": "text" },
+      "items": { "enum": ["text", "image.input", "file.input", "web.read", "audio.output"] }
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["opening", "instructions"],
+      "properties": {
+        "opening": { "$ref": "#/$defs/body", "maxLength": 2000 },
+        "instructions": { "$ref": "#/$defs/body", "maxLength": 900000 }
+      }
+    }
+  },
+  "$defs": {
+    "label": {
+      "type": "string",
+      "pattern": "\\S",
+      "not": { "pattern": "[\\u0000-\\u001F\\u007F-\\u009F\\u2028\\u2029]" }
+    },
+    "body": {
+      "type": "string",
+      "pattern": "\\S",
+      "not": { "pattern": "[\\u0000-\\u0008\\u000B\\u000C\\u000E-\\u001F\\u007F-\\u009F]" }
+    }
+  }
+}
