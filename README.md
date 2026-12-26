@@ -3,7 +3,32 @@
 **我在我的对话里创作，你在你的对话里体验。**  
 *Born in one conversation. Runs in another.*
 
-保存原图，发给能看图、能读取公开链接的 AI。看到「今天想打开什么？」就可以直接回复名字。如果它只描述了画面，补一句 **打开沐衍**。
+试试《明日夜车》。同一张车票，有人想回到离开家乡的那天，有人想重选第一份工作。发给朋友时，三站的故事规则和两次打孔机会一起交给了他。对座的人会先问他自己的故事。
+
+**[试试《明日夜车》](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/night-train.png)**　·　**[打开 Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-0.3.0.png)**　·　**[下载离线制卡机](https://github.com/riseagain1/MUYAN/raw/refs/heads/main/studio/MUYAN-Studio.html)**
+
+<a href="cards/studio-0.3.0.png"><img alt="沐衍 Studio · 对话创作" width="31%" src="cards/studio-0.3.0.png"></a>　<a href="cards/night-train.png"><img alt="明日夜车 · 三站的选择" width="31%" src="cards/night-train.png"></a>　<a href="cards/two-shores.png"><img alt="两岸之间 · 一次决策演练" width="31%" src="cards/two-shores.png"></a>
+
+## 先收一张卡
+
+保存**单张 PNG 原图**，发给能看图和读取二维码的 AI。若它只描述画面，回复「请读齐图上所有 MY1 码，核对后打开这份衍本」。卡里装着完整开场和互动规则。读不全时可以发对应的作品文件。
+
+| 作品 | 从这里开始 | 文件 |
+| --- | --- | --- |
+| [明日夜车](cards/night-train.png) | 在三个车站之间，遇见另一个做了相反选择的自己。 | [原件](releases/0.3.0/night-train.yan.json) |
+| [两岸之间](cards/two-shores.png) | 试过两种不同的生活，再安排一次明天能做的小实验。 | [原件](releases/0.3.0/two-shores.yan.json) |
+| [深空邮局](cards/deep-space-mail-offline.png) | 选一颗星，收一封来自远方的回信。 | [原件](examples/deep-space-mail.yan.json) |
+| 五分钟复盘 | 从一次选择里找一个能验证的假设。 | [原件](examples/review.yan.json) |
+
+## 再做一张自己的卡
+
+把 [Studio 作品卡](cards/studio-0.3.0.png) 发到原来的创作对话，选中项目，**/试玩**、**/修改**、**/审稿**，最后 **/制卡**。AI 负责整理你认可的互动规则。用[制卡机](studio/MUYAN-Studio.html)的 **Download raw file** 将 HTML 保存到本机，用浏览器打开，导入衍本文件或粘贴确认过的 JSON，选一幅画面，保存 PNG。你可以把同一张卡发给许多朋友。
+
+[完整制作流程](docs/studio.md) · [Studio 原件](releases/0.3.0/studio.yan.json) · [作品卡读码说明](docs/card-1.md)
+
+**分享前审阅全文。** 二维码可以还原全部文字。制卡在本机完成，不自动上传、登记或公开上架。能否直接交付文件取决于对话宿主。
+
+## 一张卡打开沐衍
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-01.png"><img alt="MUYAN 沐衍 · 入口卡 01，发给 AI 打开" width="440" src="cards/muyan-pass-01.png"></a>
@@ -11,28 +36,15 @@
 
 **[保存入口卡原图](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-01.png)**　·　[取离线包](travel.json)　·　[查看使用说明](docs/entry.md)
 
-## 今天想打开什么？
-
 | 回复 | 会发生什么 |
 | --- | --- |
-| **/Arcade** | 进入 [Muyan Arcade](https://github.com/riseagain1/MUYAN-ARCADE)。发 **/001**，接一通《异时来电》。 |
-| **/衍本** | 选一次体验。直接说「深空邮局」或「五分钟复盘」也可以。 |
-| **/Studio** | 选定一个点子，试一轮，修改后确认导出一份文字草稿。 |
+| **/Arcade** | 进入 [Muyan Arcade](https://github.com/riseagain1/MUYAN-ARCADE)，再发 **/001** 接一通《异时来电》。 |
+| **/衍本** | 浏览作品，也可以直接说「明日夜车」。 |
+| **/Studio** | 把选定的项目提炼成别人可以重新体验的衍本。 |
 
-**/沐衍** 暂停并回到这里。**/继续体验** 在同一段对话里接着来。**/刷新沐衍** 检查新的入口目录。旧游戏、存档和分享来信仍由 Arcade 处理。
+**/沐衍** 暂停并返回，**/继续体验** 恢复，**/刷新沐衍** 读取新目录。旧入口卡联网会打开新版。原图内置的离线快照保持在 0.2.0。需要新版离线包时，可直接发送 [travel.json](travel.json)，其中包含四份作品和 Studio。Arcade 仍需联网。旧游戏、私档和来信照常由 Arcade 处理。
 
-二维码指向最新菜单，选定后再取相应文件。PNG 原图还附带一份公开的离线包。不同 AI 对联网、读图、文件和长对话的支持各异。不能联网但能运行 Python 时，可让 AI 读取原图的 MUYAN 文本字段。转发压缩可能丢失该字段，此时保存 [travel.json](https://raw.githubusercontent.com/riseagain1/MUYAN/main/travel.json) 并作为文件发给 AI。离线包包含两份衍本和 Studio 创作预览，Arcade 仍需联网。
-
-## 一份衍本能带走什么？
-
-**衍本（Yan）** 写下作品如何开场、如何回应。作者可以把同一份文件交给许多人，每个人都从自己的回答开始。这里有两份可独立使用的原件。
-
-| 作品 | 你的第一步 | 作品文件 |
-| --- | --- | --- |
-| **深空邮局** | 选一颗星，收一封来自远方的回信。 | [下载或查看](examples/deep-space-mail.yan.json) |
-| **五分钟复盘** | 选一次出乎意料的决定，找到一个能验证的下一步。 | [下载或查看](examples/review.yan.json) |
-
-打开文件，选择 **Download raw file**。发给能完整读取 JSON 的 AI，核对来源后说「打开这份衍本」。
+<details><summary>早期固定版本引用卡</summary>
 
 ### 也可以直接发一张卡
 
@@ -40,14 +52,14 @@
 
 <a href="cards/deep-space-mail-1.0.0.png"><img alt="深空邮局 · 衍本引用卡" width="320" src="cards/deep-space-mail-1.0.0.png"></a>
 
+</details>
+
 ## 开放格式与版本
 
-[入口 0.2.0 使用说明](docs/entry.md) · [当前菜单](start.json) · [本版快照](releases/0.2.0/start.json) · [衍本 0.1 草案](docs/yan-0.1.md) · [JSON Schema](schemas/yan-0.1.schema.json) · [文件摘要](SHA256SUMS)
-
-Studio 的创作预览只在当前对话里整理和试用草稿。自动制卡、上传、登记和在线发行尚未开放。不要把私人聊天、存档或凭据当作公开作品分享。
+[入口说明](docs/entry.md) · [当前菜单](start.json) · [0.3.0 快照](releases/0.3.0/start.json) · [衍本 0.1 草案](docs/yan-0.1.md) · [JSON Schema](schemas/yan-0.1.schema.json) · [文件摘要](SHA256SUMS)
 
 ## English
 
-Save the full-size pass and send it to an assistant that can read images and public links. Choose **Arcade**, **Studio**, or **衍本**. If the assistant only describes the image, ask it to open MUYAN. When links are unavailable, attach [travel.json](travel.json) instead. The two examples and the Studio draft preview are in Simplified Chinese. Arcade requires internet access.
+Send one original work card to an assistant that can decode QR images. The MY1 codes carry the complete work. Each reader starts fresh. Use the Studio card to develop and review a work in conversation. Download the [offline card maker](studio/MUYAN-Studio.html), open it in a browser, import the approved Yan file or JSON, and save the resulting PNG. Anyone with the card can recover the text. Saving it does not upload or publish your work.
 
 [MUYAN Labs](https://muyanlabs.com/) · [Arcade](https://github.com/riseagain1/MUYAN-ARCADE)
