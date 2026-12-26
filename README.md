@@ -5,16 +5,16 @@
 用 Arcade 接一通来自未来的电话，用对轴修好一段字幕，或者把你和 AI 一起做的工具交给 Studio，印成一张朋友也能用的卡。
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-02.png"><img alt="MUYAN 沐衍 · 入口卡 02。把整张图发给 AI，打开 Arcade、Studio 或对轴。" width="520" src="cards/muyan-pass-02.png"></a>
+<a href="https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-03.png"><img alt="MUYAN 沐衍 · 入口卡 03。把整张图发给 AI，打开 Arcade、Studio 或对轴。" width="520" src="cards/muyan-pass-03.png"></a>
 </p>
 
-**[保存入口卡原图](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-02.png)**　·　[取离线包](travel.json)　·　[查看使用说明](docs/entry.md)
+**[保存入口卡原图](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-03.png)**　·　[取离线包](travel.json)　·　[查看使用说明](docs/entry.md)
 
 把原图发到能读图、能访问公开文件的对话里。等它显示首页，回复应用名。知道要用哪个？随图发一条指令就能直达。
 
 | 应用 | 发给 AI 的指令 | 试试这样用 |
 | --- | --- | --- |
-| [Arcade](https://github.com/riseagain1/MUYAN-ARCADE) | **/Arcade** | 选 **/001** 接听《异时来电》，或选 **/002** 进入[《人生观众席》](https://muyanlabs.com/works/the-audience/)，讲一件今天发生的小事。 |
+| [Arcade](https://github.com/riseagain1/MUYAN-ARCADE) | **/Arcade** | 选 **/001** 接听《异时来电》。明年的你发来一条消息，你会回什么？ |
 | [Studio](cards/studio-0.6.0.png) | **/Studio** | 回到做项目的对话里，说「把我们做过的项目列出来，我想挑一个做成应用」。 |
 | [对轴 · CueShift](cards/cueshift.png) | **/对轴** | 发一段 SRT，说「第 3 到 8 句提前 200 毫秒」。核对改动后，回复「导出 SRT」。 |
 
@@ -24,7 +24,7 @@
 
 假设你修好了采访的字幕，朋友也想用。把[对轴卡](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift.png)发给他。他上传自己的字幕，告诉 AI 偏了多少。你的视频、台词和聊天都留在你这里。
 
-如果 AI 读不出卡，直接发[对轴应用文件](releases/0.5.1/cueshift.yan.json)。需要精确处理长字幕，可以用[网页版对轴](https://muyanlabs.com/products/muyan/#cueshift)在本机操作。附件、计算和联网能力由所用的 AI 提供。
+如果 AI 读不出卡，直接发[对轴应用文件](https://raw.githubusercontent.com/riseagain1/CueShift/fc96ce56d017f110c3b1f08335cdb094ad0432c1/releases/1.0.0/cueshift.yan.json)。规则和示例都在 [CueShift 开源仓库](https://github.com/riseagain1/CueShift)。需要精确处理长字幕，可以用[网页版对轴](https://muyanlabs.com/products/muyan/#cueshift)在本机操作。附件、计算和联网能力由所用的 AI 提供。
 
 ## 做一张自己的卡
 
@@ -49,9 +49,9 @@
 
 <details><summary>旧卡、离线使用与开发资料</summary>
 
-[入口卡 01](cards/muyan-pass-01.png) 和 [02](cards/muyan-pass-02.png) 在线都读取[当前菜单](start.json)。已打开的对话可用 **/刷新沐衍** 检查更新。旧票、私人存档和来信继续由 Arcade 处理。
+[入口卡 01](cards/muyan-pass-01.png)、[02](cards/muyan-pass-02.png) 和 [03](cards/muyan-pass-03.png) 在线都读取[当前菜单](start.json)。已打开的对话可用 **/刷新沐衍** 检查更新。旧票、私人存档和来信继续由 Arcade 处理。
 
-原图内置离线快照，01 为 0.2.0，02 为 0.6.0。截图可能丢失快照。能读文件的 AI 也可以直接接收[离线包](travel.json)，使用对轴、Studio 的本地功能和上面四个应用。Arcade、社区和公开发行需要联网。
+原图内置离线快照，01 为 0.2.0，02 为 0.6.0，03 为 0.6.1。截图可能丢失快照。能读文件的 AI 也可以直接接收[离线包](travel.json)，使用对轴、Studio 的本地功能和上面四个应用。Arcade、社区和公开发行需要联网。
 
 底层的衍本格式用于存储应用的身份、开场和规则。[格式草案](docs/yan-0.1.md) · [Schema](schemas/yan-0.1.schema.json) · [作品卡读取](docs/card-1.md) · [文件摘要](SHA256SUMS) · [版本存档](releases/) · [早期制卡机](studio/MUYAN-Studio.html)
 
@@ -65,7 +65,7 @@
 
 ## English
 
-Send the [original MUYAN pass](cards/muyan-pass-02.png) to an AI that can read images and fetch public files. Open **/Arcade** for games, **/Studio** to package a project, or **/CueShift** to retime subtitles. For an English game menu, use the [standalone Arcade pass](https://riseagain1.github.io/MUYAN-ARCADE/?lang=en#pass). A [browser version of CueShift](https://muyanlabs.com/en/products/muyan/#cueshift) can process SRT files locally.
+Send the [original MUYAN pass](cards/muyan-pass-03.png) to an AI that can read images and fetch public files. Open **/Arcade** to play OTHERLINE, **/Studio** to package a project, or [**/CueShift**](https://github.com/riseagain1/CueShift) to retime subtitles. For an English game menu, use the [standalone Arcade pass](https://riseagain1.github.io/MUYAN-ARCADE/?lang=en#pass). A [browser version of CueShift](https://muyanlabs.com/en/products/muyan/#cueshift) can process SRT files locally.
 
 In Studio, use **/发行** to get the app file. Select it on the [publishing page](https://muyan-studio.entrpy.workers.dev/#publish), review the full text and confirm publication. After verification the browser downloads your card. Anyone can copy a public app. Keep the encrypted management file and password separately for future updates or removal.
 

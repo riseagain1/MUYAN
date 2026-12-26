@@ -1,6 +1,6 @@
 # 沐衍 Studio · 把做好的应用交给别人
 
-你和 AI 一起反复调整字幕，摸索出一套校时方法。把提前、推迟、校正和撤销的规则留下，删去片名与台词。朋友打开[对轴](../cards/cueshift.png)，就能处理他自己的字幕。[查看这份应用的规则](../releases/0.5.1/cueshift.yan.json)
+你和 AI 一起反复调整字幕，摸索出一套校时方法。把提前、推迟、校正和撤销的规则留下，删去片名与台词。朋友打开[对轴](../cards/cueshift.png)，就能处理他自己的字幕。[查看这份应用的规则](https://raw.githubusercontent.com/riseagain1/CueShift/fc96ce56d017f110c3b1f08335cdb094ad0432c1/releases/1.0.0/cueshift.yan.json)
 
 同样的方法也能做出一趟会根据乘客选择改变终点的夜车。朋友拿到卡，第一句问的是他想重返哪一天。你说过什么、在哪一站下车，都留在你的对话里。
 
