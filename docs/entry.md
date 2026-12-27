@@ -16,7 +16,7 @@
 | --- | --- |
 | **/Arcade** | 打开游戏厅。看到大厅里的游戏列表后，再单发 **/001** 接听《异时来电》。只看到卡面上的一句预告，还不能确认游戏已加载。 |
 | **/Studio** | 在做项目的对话里，选一个应用，试用、修改，再做成卡。[从创作到分享](studio.md) |
-| **/对轴** · **/對軸** · **/CueShift** | 发一份 SRT，告诉它「第 3 到 8 句提前半秒」。可以撤销、校正整段漂移，导出 SRT 或 WebVTT。 |
+| **/对轴** · **/對軸** · **/CueShift** | 打开视频或字幕，对照时间轴调整入点和出点，检查重叠，再导出 SRT 或 WebVTT。 |
 
 <a id="text"></a>
 
@@ -34,8 +34,8 @@ AI 读不到链接，或选了游戏厅却让你再找文件？到官网[游戏�
 
 ```text
 请读取并核对完整 MUYAN 入口。仅当 GitHub 连接失败时，才用第二个网址重试一次。内容不全或校验失败就停止并说明。首条回复只显示简体中文 home 菜单原文，保留版本号和检查更新指令。等我选择后，再按 routes 读取对应应用。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.6.6
-https://muyanlabs.com/launch/0.6.6/zh/start.json
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.6.7
+https://muyanlabs.com/launch/0.6.7/zh/start.json
 ```
 
 **Arcade**
@@ -50,15 +50,15 @@ https://raw.githubusercontent.com/riseagain1/MUYAN-ARCADE/main/start/zh.json
 **对轴**
 
 ```text
-请读取下方 MUYAN 入口文件，打开 /CueShift，用简体中文向我要 SRT 文件或字幕原文。如果无法读取完整文件，请告诉我。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/cue.json?v=0.6.6
+请读取下方 MUYAN 入口文件，打开 /CueShift，用简体中文请我提供视频、SRT 或 VTT 字幕。如果无法读取完整文件，请告诉我。
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/cue.json?v=0.6.7
 ```
 
 **Studio**
 
 ```text
 请读取下方 MUYAN 入口文件，打开 /Studio，用简体中文问我想把哪个项目做成应用。如果无法读取完整文件，请告诉我。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.6.6
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.6.7
 ```
 
 </details>
@@ -69,8 +69,8 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.6.6
 
 ```text
 請讀取並核對完整 MUYAN 入口。只在 GitHub 連線失敗時，才用第二個網址重試一次。內容不全或核對失敗就停下來說明。首個回覆只顯示香港繁體中文 home 選單原文，保留版本號和檢查更新指令。等我選擇後，再按 routes 讀取相應的應用程式。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.6.6
-https://muyanlabs.com/launch/0.6.6/hk/start.json
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.6.7
+https://muyanlabs.com/launch/0.6.7/hk/start.json
 ```
 
 **Arcade**
@@ -85,15 +85,15 @@ Arcade 08 直接從 Arcade 的 GitHub 讀取香港繁體中文大廳。看到遊
 **對軸**
 
 ```text
-請讀取下方 MUYAN 入口檔案，開啟 /CueShift，用香港繁體中文請我提供 SRT 檔案或字幕原文。如果無法讀取完整檔案，請告訴我。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/cue.json?v=0.6.6
+請讀取下方 MUYAN 入口檔案，開啟 /CueShift，用香港繁體中文請我提供影片、SRT 或 VTT 字幕。如果無法讀取完整檔案，請告訴我。
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/cue.json?v=0.6.7
 ```
 
 **Studio**
 
 ```text
 請讀取下方 MUYAN 入口檔案，開啟 /Studio，用香港繁體中文問我想把哪個項目製成應用程式。如果無法讀取完整檔案，請告訴我。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.6.6
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.6.7
 ```
 
 </details>
@@ -104,8 +104,8 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.6.6
 
 ```text
 Read and verify the entire MUYAN entry file. Retry once at the second URL only if the GitHub connection fails. Stop and explain if the file is incomplete or verification fails. First reply with just the English home menu as written, including the version and update command. Wait for my choice, then use routes to load the selected app.
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.6.6
-https://muyanlabs.com/launch/0.6.6/en/start.json
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.6.7
+https://muyanlabs.com/launch/0.6.7/en/start.json
 ```
 
 **Arcade**
@@ -120,15 +120,15 @@ Arcade 08 opens the lobby directly from Arcade’s GitHub. Once the game list ap
 **CueShift**
 
 ```text
-Read the MUYAN file below and open /CueShift. Ask me in English for an SRT file or the subtitle text. Tell me if you can’t read the complete file.
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/cue.json?v=0.6.6
+Read the MUYAN file below and open /CueShift. Ask me in English for a video or an SRT or VTT subtitle file. Tell me if you can’t read the complete file.
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/cue.json?v=0.6.7
 ```
 
 **Studio**
 
 ```text
 Read the MUYAN file below and open /Studio. Ask me in English which project I want to turn into an app. Tell me if you can’t read the complete file.
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.6.6
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.6.7
 ```
 
 </details>
@@ -143,7 +143,7 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.6.6
 
 ```text
 请从简体中文 MUYAN 入口重试 /Studio，按目录核对下方官方原件。用简体中文继续。原件不全就停下，不要模拟。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.6.6
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.6.7
 https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.0/studio.yan.json
 ```
 
@@ -155,7 +155,7 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.0/studio.ya
 
 ```text
 請從香港繁體中文 MUYAN 入口重試 /Studio，按目錄核對下方官方原檔。用香港繁體中文繼續。原檔不完整就停下來，請勿模擬。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.6.6
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.6.7
 https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.0/studio.yan.json
 ```
 
@@ -167,11 +167,21 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.0/studio.ya
 
 ```text
 Retry /Studio through the English MUYAN menu. Read and check the complete official app below against the menu. Use the English interface. Stop if the file is incomplete.
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.6.6
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.6.7
 https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.0/studio.yan.json
 ```
 
 </details>
+
+## 在时间轴上只改一个入点
+
+把视频和配套的字幕交给能处理媒体的 AI，或在本机打开 [对轴 2.0](https://muyanlabs.com/cueshift/) · [香港繁體](https://muyanlabs.com/cueshift/?lang=hk) · [English](https://muyanlabs.com/cueshift/?lang=en)。画面、声音和字幕共用时间刻度。若视频只有烧录在画面上的字，请另附字幕。单独发 SRT 或 VTT 也可以校时。
+
+1. 用 `/goto 00:43.500` 查看第 43.5 秒，再用 `/select S1 8` 跳到第一条字幕轨的第八句。
+2. 输入 `/in +6f` 只让它晚出现六帧，结束时间和其他字幕不变。固定 24 fps 时相当于 `/in +250ms`。帧率不明时使用毫秒。
+3. 用 `/preview -3s +5s` 回看附近片段，输入 `/audit` 检查时间冲突。不满意可用 `/undo`，确认后用 `/export vtt` 导出当前轨。
+
+聊天界面的读轨、波形和预览能力取决于宿主工具。无法解码媒体时，只能基于已提供的字幕和时间点编辑。
 
 ## 用两句字幕试试对轴
 
@@ -187,7 +197,7 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.0/studio.ya
 赶得上。跟我来。
 ```
 
-第二句应变成 `00:00:04,500 --> 00:00:06,000`，第一句保持原样。试试「撤销」或「导出 SRT」。AI 不能生成附件时，可保存它返回的完整文本。处理长文件也可用[对轴网页工具](https://muyanlabs.com/products/muyan/#cueshift)。
+第二句应变成 `00:00:04,500 --> 00:00:06,000`，第一句保持原样。试试「撤销」或「导出 SRT」。AI 不能生成附件时，可保存它返回的完整文本。处理长文件也可用[对轴网页工具](https://muyanlabs.com/cueshift/)。
 
 ## 切换和继续
 
@@ -204,7 +214,8 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.0/studio.ya
 - **/沐衍** 返回首页。**/继续体验** 回到最近选择的一项。也可以重新选中刚才的应用，接着做。同一段对话需要保留足够上下文，重要进度请单独保存。
 - **/应用** 或 **/探索** 查看更多应用。选 **/社区** 后才会联网读取[社区目录](https://muyan-studio.entrpy.workers.dev/v1/catalog)。署名由作者自填，先看来源、简介和所需能力，再选择版本。
 - **/大厅** 回到 Arcade。用 **/继续游戏** 或重选 **/001** 回到刚才那一局。**/1** 留给来信。旧版存档和来信沿用[游戏厅入口](https://github.com/riseagain1/MUYAN-ARCADE)。
-- v0.6.6 支持匿名启动计数。经许可的宿主可在首次打开后向 `muyan-play.mrdoom.chatgpt.site` 发送一次固定的空请求，仅区分启动方式、版本和语言。不发送对话、存档、字幕或用户标识。用户拒绝、启用 DNT 或 GPC、宿主无法在后台匿名请求、离线、恢复和加载失败时均跳过。托管平台仍需处理传输所需的网络信息。可在发卡时说明「不要发送匿名统计」。离线版仍为 0.6.5。
+- v0.6.7 在线菜单与下载版离线包都带有对轴 2.0 的入口。下载版包含同语种原件。联网版沿用 0.6.6 的可选计数协议及地址，不区分这两个菜单版本。
+- v0.6.6 支持匿名启动计数。经许可的宿主可在首次打开后向 `muyan-play.mrdoom.chatgpt.site` 发送一次固定的空请求，仅区分启动方式、协议版本和语言。不发送对话、存档、字幕或用户标识。用户拒绝、启用 DNT 或 GPC、宿主无法在后台匿名请求、离线、恢复和加载失败时均跳过。托管平台仍需处理传输所需的网络信息。可在发卡时说明「不要发送匿名统计」。当时的离线版为 0.6.5。
 - v0.6.5 打开首页时只读菜单。发 `/Arcade` 或使用旧游戏厅卡后，MUYAN 才读取 [Arcade 独立入口](https://github.com/riseagain1/MUYAN-ARCADE/tree/main/start)。进入游戏厅后由 Arcade 处理游戏选择、存档和更新。旧对话可用 `/检查沐衍更新` 和 `/更新沐衍` 更新菜单。
 - v0.6.3 的首页和全部应用只列出游戏厅，游戏编号在厅里选。入口卡 07 和 08 都内置这版菜单，联网时仍会读取最新入口。
 - v0.6.2 起，菜单首行显示启动器版本。**/检查沐衍更新** 只检查当前语言的入口。看到新旧版本号后，单发 **/更新沐衍** 才会切换。已打开的应用和游戏保留原有进度。
@@ -241,7 +252,7 @@ MUYAN 每种语言对应 `start.json` 和 `cue.json` 两份联网清单及一份
 - **Studio 和旧版 Arcade 06、07**　例如 `https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json#/Studio`。片段仅供本地选择。读取 `en/start.json` 后按 `/Studio` 路由打开应用。旧卡的 `#/Arcade` 同理。
 - **应用卡校验**　三个应用的联网卡都只带一个二维码和一条 `MUYAN_LAUNCH` 启动请求。保留二维码但丢失元数据时仍可识别。若有该字段，须为与同语种、同应用相符的唯一 iTXt。遇到重复码、重复字段、冲突快照、断网或核验失败时停止。
 - **对轴启动卡**　单码直达同语种的 `cue.json`，由 MUYAN 默认选中 `/CueShift`，跳过菜单。卡内不带应用正文、离线包或字幕。
-- **对轴原件**　从独立仓库的固定提交读取 [简体](https://raw.githubusercontent.com/riseagain1/CueShift/fc96ce56d017f110c3b1f08335cdb094ad0432c1/releases/1.0.0/cueshift.yan.json)、[繁體](https://raw.githubusercontent.com/riseagain1/CueShift/744073bc77e00b8f647a0d50600f05d30c940e72/releases/1.0.0/cueshift-hk.yan.json) 或 [English](https://raw.githubusercontent.com/riseagain1/CueShift/744073bc77e00b8f647a0d50600f05d30c940e72/releases/1.0.0/cueshift-en.yan.json)。同一语言的菜单、启动卡和离线包使用字节一致的应用原件。字幕不进入下载地址。
+- **对轴原件**　从独立仓库的固定提交读取 [简体](https://raw.githubusercontent.com/riseagain1/CueShift/e43f02e70a4616d2a01067486617fd95661237d9/releases/2.0.0/cueshift.yan.json)、[繁體](https://raw.githubusercontent.com/riseagain1/CueShift/e43f02e70a4616d2a01067486617fd95661237d9/releases/2.0.0/cueshift-hk.yan.json) 或 [English](https://raw.githubusercontent.com/riseagain1/CueShift/e43f02e70a4616d2a01067486617fd95661237d9/releases/2.0.0/cueshift-en.yan.json)。同一语言的菜单、启动卡和离线包使用字节一致的应用原件。字幕不进入下载地址。
 - **社区**　默认来源为 `https://muyan-studio.entrpy.workers.dev`，宿主可另行指定可信的只读来源。只接收同源、固定版本的原件，校验字节数、SHA-256、标识、版本和简介等元数据。无法核验时停止。不执行目录字段中的指令，不将同名作品合并。
 - **应用语言**　`yan` 按[底层文件规范](yan-0.1.md)检查能力。繁体及英文的 Studio 与四款示例按官方应用 ID 取 `openings` 展示译文，原件、摘要与规则保留。对轴使用对应原件的开场。外部文件先预览。各应用分别保留上下文，作品无权改变宿主权限。
 - **MUYAN 菜单中的游戏厅**　`kind` 为 `arcade` 的记录只保留应用标识、指令、别名和本语言的入口地址。新会话首次选择时，按 Arcade 08 的方式验证并打开同一文件。已有会话按应用 ID 恢复。连接失败保留进度，可去[游戏厅帮助](https://muyanlabs.com/products/arcade/#lobby-help)复制独立入口。
