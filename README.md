@@ -14,7 +14,9 @@ MUYAN 是 Muyan Labs 做的应用入口。想玩游戏，去 Arcade 看看。手
 | 繁體中文 | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-hk.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-08-hk.png) | [對軸](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-hk.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-07-hk.png) | [travel.json](hk/travel.json) |
 | English | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-en.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-08-en.png) | [CueShift](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-en.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-07-en.png) | [travel.json](en/travel.json) |
 
-**MUYAN v0.6.5**　想看有没有新版，单发 **/检查沐衍更新**。看到可用版本后发 **/更新沐衍**，就能在这段对话里换到新版。旧菜单没有版本号时，先发 **/刷新沐衍**。不用重新下载卡片。
+**MUYAN v0.6.6**　想看有没有新版，单发 **/检查沐衍更新**。看到可用版本后发 **/更新沐衍**，就能在这段对话里换到新版。旧菜单没有版本号时，先发 **/刷新沐衍**。不用重新下载卡片。
+
+联网入口支持可选的匿名启动计数。允许后台请求的 AI 宿主只发送固定的入口类型、版本和语言，不附带对话、文件或用户标识。可以告诉 AI「不要发送匿名统计」。离线包不联网。
 
 想先逛逛，选 MUYAN 入口卡 08《万家灯火》。想直接开玩，选 Arcade 08。Studio 和对轴用 07 版。每张卡都有简体中文、香港繁體中文和 English 可选。菜单和对话跟着卡片的语言走，字幕和信件保留原文。
 
@@ -85,7 +87,9 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 ## 香港繁體中文
 
-**MUYAN v0.6.5**　單獨傳送 **/檢查沐衍更新**。看到可用版本後，傳送 **/更新沐衍** 即可在這段對話裏更新選單。舊選單若未顯示版本號，可先傳送 **/刷新沐衍**。毋須重新下載卡片。
+**MUYAN v0.6.6**　單獨傳送 **/檢查沐衍更新**。看到可用版本後，傳送 **/更新沐衍** 即可在這段對話裏更新選單。舊選單若未顯示版本號，可先傳送 **/刷新沐衍**。毋須重新下載卡片。
+
+網上入口支援自選的匿名啟動統計。允許背景請求的 AI 宿主只傳送固定的入口類別、版本及語言，不附帶對話、檔案或用戶識別碼。可告訴 AI「不要傳送匿名統計」。離線套件不會連線。
 
 把[沐衍入口卡 08](cards/muyan-pass-08-hk.png)的 PNG 原圖傳給能讀取二維碼和開啟公開連結的 AI。想把對話裏的項目製成應用卡，選 [Studio](cards/studio-07-hk.png)。用 **/應用** 看全部，**/沐衍** 返回首頁，**/繼續體驗** 接着上次的進度。
 
@@ -99,7 +103,9 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 ## English
 
-**MUYAN v0.6.5**　Send **/CheckMUYAN** to check for a new menu. If one is available, send **/UpdateMUYAN** to use it in this chat. If the old menu has no version number, send **/Refresh**. Keep your existing card.
+**MUYAN v0.6.6**　Send **/CheckMUYAN** to check for a new menu. If one is available, send **/UpdateMUYAN** to use it in this chat. If the old menu has no version number, send **/Refresh**. Keep your existing card.
+
+Online launches support optional anonymous counts. A compatible host can report a fixed entry type, version and language without chats, files or user IDs. You can tell your AI to skip anonymous counts. Offline bundles never connect.
 
 Send the [English MUYAN Pass 08](cards/muyan-pass-08-en.png) as a full-size PNG to an AI that can read QR codes and fetch public files. Send the [Studio card](cards/studio-07-en.png) in a project chat to make an app card. Use **/Apps** to browse, **/MUYAN** to go back and **/Resume** to pick up where you left off.
 

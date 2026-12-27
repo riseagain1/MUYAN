@@ -34,8 +34,8 @@ AI 读不到链接，或选了游戏厅却让你再找文件？到官网[游戏�
 
 ```text
 请读取并核对完整 MUYAN 入口。仅当 GitHub 连接失败时，才用第二个网址重试一次。内容不全或校验失败就停止并说明。首条回复只显示简体中文 home 菜单原文，保留版本号和检查更新指令。等我选择后，再按 routes 读取对应应用。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.6.5
-https://muyanlabs.com/launch/0.6.5/zh/start.json
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.6.6
+https://muyanlabs.com/launch/0.6.6/zh/start.json
 ```
 
 **Arcade**
@@ -51,14 +51,14 @@ https://raw.githubusercontent.com/riseagain1/MUYAN-ARCADE/main/start/zh.json
 
 ```text
 请读取下方 MUYAN 入口文件，打开 /CueShift，用简体中文向我要 SRT 文件或字幕原文。如果无法读取完整文件，请告诉我。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/cue.json?v=0.6.5
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/cue.json?v=0.6.6
 ```
 
 **Studio**
 
 ```text
 请读取下方 MUYAN 入口文件，打开 /Studio，用简体中文问我想把哪个项目做成应用。如果无法读取完整文件，请告诉我。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.6.5
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.6.6
 ```
 
 </details>
@@ -69,8 +69,8 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.6.5
 
 ```text
 請讀取並核對完整 MUYAN 入口。只在 GitHub 連線失敗時，才用第二個網址重試一次。內容不全或核對失敗就停下來說明。首個回覆只顯示香港繁體中文 home 選單原文，保留版本號和檢查更新指令。等我選擇後，再按 routes 讀取相應的應用程式。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.6.5
-https://muyanlabs.com/launch/0.6.5/hk/start.json
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.6.6
+https://muyanlabs.com/launch/0.6.6/hk/start.json
 ```
 
 **Arcade**
@@ -86,14 +86,14 @@ Arcade 08 直接從 Arcade 的 GitHub 讀取香港繁體中文大廳。看到遊
 
 ```text
 請讀取下方 MUYAN 入口檔案，開啟 /CueShift，用香港繁體中文請我提供 SRT 檔案或字幕原文。如果無法讀取完整檔案，請告訴我。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/cue.json?v=0.6.5
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/cue.json?v=0.6.6
 ```
 
 **Studio**
 
 ```text
 請讀取下方 MUYAN 入口檔案，開啟 /Studio，用香港繁體中文問我想把哪個項目製成應用程式。如果無法讀取完整檔案，請告訴我。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.6.5
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.6.6
 ```
 
 </details>
@@ -104,8 +104,8 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.6.5
 
 ```text
 Read and verify the entire MUYAN entry file. Retry once at the second URL only if the GitHub connection fails. Stop and explain if the file is incomplete or verification fails. First reply with just the English home menu as written, including the version and update command. Wait for my choice, then use routes to load the selected app.
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.6.5
-https://muyanlabs.com/launch/0.6.5/en/start.json
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.6.6
+https://muyanlabs.com/launch/0.6.6/en/start.json
 ```
 
 **Arcade**
@@ -121,14 +121,14 @@ Arcade 08 opens the lobby directly from Arcade’s GitHub. Once the game list ap
 
 ```text
 Read the MUYAN file below and open /CueShift. Ask me in English for an SRT file or the subtitle text. Tell me if you can’t read the complete file.
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/cue.json?v=0.6.5
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/cue.json?v=0.6.6
 ```
 
 **Studio**
 
 ```text
 Read the MUYAN file below and open /Studio. Ask me in English which project I want to turn into an app. Tell me if you can’t read the complete file.
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.6.5
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.6.6
 ```
 
 </details>
@@ -143,7 +143,7 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.6.5
 
 ```text
 请从简体中文 MUYAN 入口重试 /Studio，按目录核对下方官方原件。用简体中文继续。原件不全就停下，不要模拟。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.6.5
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.6.6
 https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.0/studio.yan.json
 ```
 
@@ -155,7 +155,7 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.0/studio.ya
 
 ```text
 請從香港繁體中文 MUYAN 入口重試 /Studio，按目錄核對下方官方原檔。用香港繁體中文繼續。原檔不完整就停下來，請勿模擬。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.6.5
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.6.6
 https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.0/studio.yan.json
 ```
 
@@ -167,7 +167,7 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.0/studio.ya
 
 ```text
 Retry /Studio through the English MUYAN menu. Read and check the complete official app below against the menu. Use the English interface. Stop if the file is incomplete.
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.6.5
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.6.6
 https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.0/studio.yan.json
 ```
 
@@ -204,6 +204,7 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.0/studio.ya
 - **/沐衍** 返回首页。**/继续体验** 回到最近选择的一项。也可以重新选中刚才的应用，接着做。同一段对话需要保留足够上下文，重要进度请单独保存。
 - **/应用** 或 **/探索** 查看更多应用。选 **/社区** 后才会联网读取[社区目录](https://muyan-studio.entrpy.workers.dev/v1/catalog)。署名由作者自填，先看来源、简介和所需能力，再选择版本。
 - **/大厅** 回到 Arcade。用 **/继续游戏** 或重选 **/001** 回到刚才那一局。**/1** 留给来信。旧版存档和来信沿用[游戏厅入口](https://github.com/riseagain1/MUYAN-ARCADE)。
+- v0.6.6 支持匿名启动计数。经许可的宿主可在首次打开后向 `muyan-play.mrdoom.chatgpt.site` 发送一次固定的空请求，仅区分启动方式、版本和语言。不发送对话、存档、字幕或用户标识。用户拒绝、启用 DNT 或 GPC、宿主无法在后台匿名请求、离线、恢复和加载失败时均跳过。托管平台仍需处理传输所需的网络信息。可在发卡时说明「不要发送匿名统计」。离线版仍为 0.6.5。
 - v0.6.5 打开首页时只读菜单。发 `/Arcade` 或使用旧游戏厅卡后，MUYAN 才读取 [Arcade 独立入口](https://github.com/riseagain1/MUYAN-ARCADE/tree/main/start)。进入游戏厅后由 Arcade 处理游戏选择、存档和更新。旧对话可用 `/检查沐衍更新` 和 `/更新沐衍` 更新菜单。
 - v0.6.3 的首页和全部应用只列出游戏厅，游戏编号在厅里选。入口卡 07 和 08 都内置这版菜单，联网时仍会读取最新入口。
 - v0.6.2 起，菜单首行显示启动器版本。**/检查沐衍更新** 只检查当前语言的入口。看到新旧版本号后，单发 **/更新沐衍** 才会切换。已打开的应用和游戏保留原有进度。
