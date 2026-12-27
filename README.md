@@ -40,7 +40,7 @@ AI 读不到卡或链接时，去[游戏厅帮助](https://muyanlabs.com/product
 
 这张卡需要联网。MUYAN 按卡片语言从 [CueShift 开源仓库](https://github.com/riseagain1/CueShift)读取对应版本。AI 停在首页时，回复 **/CueShift**。读不到链接时，可以把同语种的离线包和字幕一起发给 AI。
 
-[对轴 2.0 网页版](https://muyanlabs.com/cueshift/)可在本机打开视频，在同一条时间轴对照画面、波形和多轨字幕。输入 `/select 8` 选中第八句，再发 `/in +6f` 只推迟入点。按帧调整需要已知的固定帧率，也可以用 `/in +250ms`。用 `/undo` 撤销，用 `/export srt` 导出。对话里能否读取媒体、生成预览或附件，取决于所用的 AI。
+在 AI 对话里打开对轴 2.0，发一份 SRT 或 VTT 字幕。输入 `/select 8` 选中第八句，再发 `/in +6f` 只推迟入点。按帧调整需要已知的固定帧率，也可以用 `/in +250ms`。用 `/undo` 撤销，用 `/export srt` 导出。对话里能否读取媒体、生成预览或附件，取决于所用的 AI。[查看产品演示和启动卡](https://muyanlabs.com/products/muyan/#cueshift)
 
 ## 做一张自己的卡
 
@@ -101,7 +101,7 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 如果 AI 只描述畫面，到[遊戲廳說明](https://muyanlabs.com/hk/products/arcade/#lobby-help)按「複製遊戲廳入口」，貼到同一段對話。其他卡片可在[入口卡說明](https://muyanlabs.com/hk/products/muyan/#pass-help)或[應用程式選單](https://muyanlabs.com/hk/products/muyan/#launcher)複製相應的啟動指令。
 
-傳送[對軸啟動卡](cards/cueshift-07-hk.png)及影片或 SRT、VTT 字幕，試試「第 8 句入點延後六格，結束時間不變」。已知固定幀率時可逐格微調，亦可用毫秒。介面用繁體中文，字幕保留原文。AI 無法讀取連結時，可傳送[離線套件](hk/travel.json)再選 **/對軸**。想在本機對照影片、波形和字幕，請開啟[對軸 2.0 網頁版](https://muyanlabs.com/cueshift/?lang=hk)。
+傳送[對軸啟動卡](cards/cueshift-07-hk.png)及影片或 SRT、VTT 字幕，試試「第 8 句入點延後六格，結束時間不變」。已知固定幀率時可逐格微調，亦可用毫秒。介面用繁體中文，字幕保留原文。AI 無法讀取連結時，可傳送[離線套件](hk/travel.json)再選 **/對軸**。影片預覽功能視乎所用的 AI 而定。[查看對軸示範及啟動卡](https://muyanlabs.com/hk/products/muyan/#cueshift)
 
 ## English
 
@@ -117,7 +117,7 @@ To view the game list offline, save an Arcade 0.3.3 offline lobby pass in [Engli
 
 If your AI only describes the picture, choose **Copy lobby entry** in [Arcade help](https://muyanlabs.com/en/products/arcade/#lobby-help) and paste it into the same chat. For other cards, use [pass help](https://muyanlabs.com/en/products/muyan/#pass-help) or [choose the matching app](https://muyanlabs.com/en/products/muyan/#launcher) to copy its instructions.
 
-The [English CueShift card](cards/cueshift-07-en.png) opens **/CueShift**. Attach a video or SRT or VTT file and try “Cue 8 start 6 frames later”. Frame edits require a known constant frame rate. You can also specify milliseconds. If your AI cannot read links, send the [offline bundle](en/travel.json) and choose **/CueShift**. To see the video, waveform and subtitles together on your device, open [CueShift 2.0 in your browser](https://muyanlabs.com/cueshift/?lang=en). Games, community apps and publishing require a connection.
+The [English CueShift card](cards/cueshift-07-en.png) opens **/CueShift**. Attach a video or SRT or VTT file and try “Cue 8 start 6 frames later”. Frame edits require a known constant frame rate. You can also specify milliseconds. If your AI cannot read links, send the [offline bundle](en/travel.json) and choose **/CueShift**. Video previews depend on the tools available in your AI chat. [See the CueShift demo and launch card](https://muyanlabs.com/en/products/muyan/#cueshift). Games, community apps and publishing require a connection.
 
 In Studio, ask for the app file to publish. Select it on the [publishing page](https://muyan-studio.entrpy.workers.dev/#publish), review the full text and confirm publication. After verification the browser downloads your card. Anyone can copy a public app. Keep the encrypted management file and password separately for future updates or removal.
 

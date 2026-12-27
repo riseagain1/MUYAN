@@ -175,7 +175,9 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.0/studio.ya
 
 ## 在时间轴上只改一个入点
 
-把视频和配套的字幕交给能处理媒体的 AI，或在本机打开 [对轴 2.0](https://muyanlabs.com/cueshift/) · [香港繁體](https://muyanlabs.com/cueshift/?lang=hk) · [English](https://muyanlabs.com/cueshift/?lang=en)。画面、声音和字幕共用时间刻度。若视频只有烧录在画面上的字，请另附字幕。单独发 SRT 或 VTT 也可以校时。
+先选一种语言查看演示和获取启动卡。[简体中文](https://muyanlabs.com/products/muyan/#cueshift) · [香港繁體](https://muyanlabs.com/hk/products/muyan/#cueshift) · [English](https://muyanlabs.com/en/products/muyan/#cueshift)
+
+把启动卡发给 AI，在对话里打开对轴 2.0 工作台，再发 SRT 或 VTT 字幕。如果 AI 能处理媒体，还可附上视频对照画面校时。若字幕已烧录在画面上，请另附字幕文件。
 
 1. 用 `/goto 00:43.500` 查看第 43.5 秒，再用 `/select S1 8` 跳到第一条字幕轨的第八句。
 2. 输入 `/in +6f` 只让它晚出现六帧，结束时间和其他字幕不变。固定 24 fps 时相当于 `/in +250ms`。帧率不明时使用毫秒。
@@ -197,7 +199,7 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.0/studio.ya
 赶得上。跟我来。
 ```
 
-第二句应变成 `00:00:04,500 --> 00:00:06,000`，第一句保持原样。试试「撤销」或「导出 SRT」。AI 不能生成附件时，可保存它返回的完整文本。处理长文件也可用[对轴网页工具](https://muyanlabs.com/cueshift/)。
+第二句应变成 `00:00:04,500 --> 00:00:06,000`，第一句保持原样。试试「撤销」或「导出 SRT」。AI 不能生成附件时，可保存它返回的完整文本。
 
 ## 切换和继续
 
