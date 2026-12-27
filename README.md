@@ -5,26 +5,26 @@
 MUYAN 是 Muyan Labs 做的应用入口。想玩游戏，去 Arcade 看看。手里有一段字幕要调，用对轴。和 AI 一起做了个好用的工具，交给 Studio 印成卡，送给朋友。
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-07-zh.png"><img alt="沐衍 · 万家灯火" width="300" src="cards/muyan-pass-07-zh.png"></a>
+<a href="https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-zh.png"><img alt="沐衍 · 万家灯火" width="300" src="cards/muyan-pass-08-zh.png"></a>
 </p>
 
 | 语言 · Language | MUYAN | Arcade | CueShift | Studio | 离线包 · Offline |
 | --- | --- | --- | --- | --- | --- |
-| 简体中文 | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-07-zh.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-06-zh.png) | [对轴](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-06-zh.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-06-zh.png) | [travel.json](zh/travel.json) |
-| 繁體中文 | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-07-hk.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-06-hk.png) | [對軸](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-06-hk.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-06-hk.png) | [travel.json](hk/travel.json) |
-| English | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-07-en.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-06-en.png) | [CueShift](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-06-en.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-06-en.png) | [travel.json](en/travel.json) |
+| 简体中文 | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-zh.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-07-zh.png) | [对轴](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-zh.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-07-zh.png) | [travel.json](zh/travel.json) |
+| 繁體中文 | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-hk.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-07-hk.png) | [對軸](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-hk.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-07-hk.png) | [travel.json](hk/travel.json) |
+| English | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-en.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-07-en.png) | [CueShift](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-en.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-07-en.png) | [travel.json](en/travel.json) |
 
 **MUYAN v0.6.4**　想看有没有新版，单发 **/检查沐衍更新**。看到可用版本后发 **/更新沐衍**，就能在这段对话里换到新版。旧菜单没有版本号时，先发 **/刷新沐衍**。不用重新下载卡片。
 
-想先逛逛，选 MUYAN 入口卡 07《万家灯火》。知道要用哪个应用，直接选它的卡。三张应用卡沿用 06 版，都有简体中文、香港繁體中文和 English 可选。菜单和对话跟着卡片的语言走，字幕和信件保留原文。
+想先逛逛，选 MUYAN 入口卡 08《万家灯火》。知道要用哪个应用，直接选它的卡。三张应用卡现为 07 版。每张卡都有简体中文、香港繁體中文和 English 可选。菜单和对话跟着卡片的语言走，字幕和信件保留原文。
 
 保存 **PNG 原图**，把整张大图发给能读二维码、能访问公开文件的 AI。只收到图片描述？去官网的[入口卡帮助](https://muyanlabs.com/products/muyan/#pass-help)或[应用卡选单](https://muyanlabs.com/products/muyan/#launcher)，选择同一张卡，点「复制启动语句」，连同网址一起粘贴到对话里。也可以直接复制[这里的三语启动语句](docs/entry.md#text)。
 
 | 应用 | 发给 AI 的指令 | 试试这样用 |
 | --- | --- | --- |
-| [Arcade](cards/arcade-06-zh.png) | **/Arcade** | 打开游戏厅。看到大厅里的游戏列表后，单发 **/001** 接听《异时来电》。 |
-| [Studio](cards/studio-06-zh.png) | **/Studio** | 回到做项目的对话里，说「把我们做过的项目列出来，我想挑一个做成应用」。 |
-| [对轴 · CueShift](cards/cueshift-06-zh.png) | **/对轴** | 发一段 SRT，说「第 3 到 8 句提前 200 毫秒」。核对改动后，回复「导出 SRT」。 |
+| [Arcade](cards/arcade-07-zh.png) | **/Arcade** | 打开游戏厅。看到大厅里的游戏列表后，单发 **/001** 接听《异时来电》。 |
+| [Studio](cards/studio-07-zh.png) | **/Studio** | 回到做项目的对话里，说「把我们做过的项目列出来，我想挑一个做成应用」。 |
+| [对轴 · CueShift](cards/cueshift-07-zh.png) | **/对轴** | 发一段 SRT，说「第 3 到 8 句提前 200 毫秒」。核对改动后，回复「导出 SRT」。 |
 
 [Muyan Arcade](https://github.com/riseagain1/MUYAN-ARCADE) 是独立应用。在线菜单已经带上它的游戏厅。发 **/Arcade** 就能选游戏，发 **/001** 时再联网取《异时来电》。在厅内发 **/检查大厅更新**，可以单独更新 Arcade。
 
@@ -32,7 +32,7 @@ MUYAN 是 Muyan Labs 做的应用入口。想玩游戏，去 Arcade 看看。手
 
 ## 让朋友用自己的材料试一次
 
-你修好了采访的字幕，朋友也想试试。把[对轴启动卡](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-06-zh.png)发给他。他在自己的 AI 对话里打开对轴，传自己的字幕。卡上只有启动信息，你的视频、台词和私聊都留在你这里。
+你修好了采访的字幕，朋友也想试试。把[对轴启动卡](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-zh.png)发给他。他在自己的 AI 对话里打开对轴，传自己的字幕。卡上只有启动信息，你的视频、台词和私聊都留在你这里。
 
 这张卡需要联网。MUYAN 按卡片语言从 [CueShift 开源仓库](https://github.com/riseagain1/CueShift)读取对应版本。AI 停在首页时，回复 **/CueShift**。读不到链接时，可以把同语种的离线包和字幕一起发给 AI。长字幕也可以用[网页版对轴](https://muyanlabs.com/products/muyan/#cueshift)在本机处理。附件、计算和联网能力取决于所用的 AI。
 
@@ -61,9 +61,11 @@ MUYAN 是 Muyan Labs 做的应用入口。想玩游戏，去 Arcade 看看。手
 
 [入口卡 01](cards/muyan-pass-01.png)、[02](cards/muyan-pass-02.png)、[03](cards/muyan-pass-03.png) 和 [04](cards/muyan-pass-04.png) 在线都读取[当前菜单](start.json)。旧对话可用 **/刷新沐衍** 直接刷新到兼容的新版。旧票、私人存档和来信继续由 Arcade 处理。
 
+本次只更新卡面上的 MUYAN 标志。入口卡 07 的[简体](cards/muyan-pass-07-zh.png)、[繁體](cards/muyan-pass-07-hk.png)和 [English](cards/muyan-pass-07-en.png) 原图，以及[三款应用卡 06](docs/entry.md#旧卡仍可使用) 都能继续使用，无需重新下载。
+
 05 系列原图仍可下载。入口卡有[简体](cards/muyan-pass-05-zh.png)、[繁體](cards/muyan-pass-05-hk.png)和 [English](cards/muyan-pass-05-en.png) 三版，对轴启动卡也保留了[简体](cards/cueshift-zh.png)、[繁體](cards/cueshift-hk.png)和 [English](cards/cueshift-en.png) 三版。
 
-入口卡原图内置离线快照，01 为 0.2.0，02 为 0.6.0，03 和 04 都是 0.6.1。05 和 06 内置同语种的 0.6.1 快照。07 内置 0.6.3 离线菜单。上表单独提供 0.6.4 离线包。截图可能丢失快照。离线可用对轴、Studio 的本地功能和上面四个应用。Arcade、社区和公开发行需要联网。
+入口卡原图内置离线快照，01 为 0.2.0，02 为 0.6.0，03 和 04 都是 0.6.1。05 和 06 内置同语种的 0.6.1 快照。07 和 08 都内置 0.6.3 离线菜单。上表单独提供 0.6.4 离线包。截图可能丢失快照。离线可用对轴、Studio 的本地功能和上面四个应用。Arcade、社区和公开发行需要联网。
 
 原来的[对轴联网启动卡](cards/cueshift.png)仍通过兼容入口打开简体版。更早的[对轴双码卡](cards/archive/cueshift-my1-1.0.0.png)保留在归档中，仍可按 [MY1 离线卡](docs/card-1.md)读取。
 
@@ -81,25 +83,25 @@ MUYAN 是 Muyan Labs 做的应用入口。想玩游戏，去 Arcade 看看。手
 
 **MUYAN v0.6.4**　單獨傳送 **/檢查沐衍更新**。看到可用版本後，傳送 **/更新沐衍** 即可在這段對話裏更新選單。舊選單若未顯示版本號，可先傳送 **/刷新沐衍**。毋須重新下載卡片。
 
-把[沐衍入口卡 07](cards/muyan-pass-07-hk.png)的 PNG 原圖傳給能讀取二維碼和開啟公開連結的 AI。傳送 **/Arcade** 或[遊戲廳卡](cards/arcade-06-hk.png)開啟遊戲廳。看到大廳後，再傳送 **/001** 接聽《異時來電》。想把對話裏的項目製成應用卡，選 [Studio](cards/studio-06-hk.png)。用 **/應用** 看全部，**/沐衍** 返回首頁，**/繼續體驗** 接着上次的進度。
+把[沐衍入口卡 08](cards/muyan-pass-08-hk.png)的 PNG 原圖傳給能讀取二維碼和開啟公開連結的 AI。傳送 **/Arcade** 或[遊戲廳卡](cards/arcade-07-hk.png)開啟遊戲廳。看到大廳後，再傳送 **/001** 接聽《異時來電》。想把對話裏的項目製成應用卡，選 [Studio](cards/studio-07-hk.png)。用 **/應用** 看全部，**/沐衍** 返回首頁，**/繼續體驗** 接着上次的進度。
 
 [Muyan Arcade](https://github.com/riseagain1/MUYAN-ARCADE) 是獨立應用程式。網上選單已附有遊戲廳，選 **/001** 時才連線讀取《異時來電》。在大廳傳送 **/检查大厅更新** 可單獨檢查遊戲廳版本。
 
 如果 AI 只描述畫面，到官網的[入口卡說明](https://muyanlabs.com/hk/products/muyan/#pass-help)或[應用程式選單](https://muyanlabs.com/hk/products/muyan/#launcher)，選擇同一張卡，按「複製啟動指令」，把指令和網址一起貼到對話裏。
 
-想調校字幕？傳送[對軸啟動卡](cards/cueshift-06-hk.png)和一份 SRT，告訴它「第 3 至 8 句提早半秒」。介面用繁體中文，字幕保留原文。AI 無法讀取連結時，傳送[離線套件](hk/travel.json)，再選 **/對軸**。
+想調校字幕？傳送[對軸啟動卡](cards/cueshift-07-hk.png)和一份 SRT，告訴它「第 3 至 8 句提早半秒」。介面用繁體中文，字幕保留原文。AI 無法讀取連結時，傳送[離線套件](hk/travel.json)，再選 **/對軸**。
 
 ## English
 
 **MUYAN v0.6.4**　Send **/CheckMUYAN** to check for a new menu. If one is available, send **/UpdateMUYAN** to use it in this chat. If the old menu has no version number, send **/Refresh**. Keep your existing card.
 
-Send the [English MUYAN Pass 07](cards/muyan-pass-07-en.png) as a full-size PNG to an AI that can read QR codes and fetch public files. Send **/Arcade** or the [Arcade card](cards/arcade-06-en.png) to open the game lobby. Choose **/001** there to play OTHERLINE. Send the [Studio card](cards/studio-06-en.png) in a project chat to make an app card. Use **/Apps** to browse, **/MUYAN** to go back and **/Resume** to pick up where you left off.
+Send the [English MUYAN Pass 08](cards/muyan-pass-08-en.png) as a full-size PNG to an AI that can read QR codes and fetch public files. Send **/Arcade** or the [Arcade card](cards/arcade-07-en.png) to open the game lobby. Choose **/001** there to play OTHERLINE. Send the [Studio card](cards/studio-07-en.png) in a project chat to make an app card. Use **/Apps** to browse, **/MUYAN** to go back and **/Resume** to pick up where you left off.
 
 [Muyan Arcade](https://github.com/riseagain1/MUYAN-ARCADE) is an independent app. The online menu comes with its lobby. Arcade fetches OTHERLINE when you choose **/001**. Send **/arcade-check** in the lobby to check for Arcade updates separately.
 
 If your AI only describes the picture, go to [pass help](https://muyanlabs.com/en/products/muyan/#pass-help) or [choose the matching app](https://muyanlabs.com/en/products/muyan/#launcher) and select **Copy instructions**. Paste both the text and the link into your chat.
 
-The [English CueShift card](cards/cueshift-06-en.png) selects **/CueShift** through MUYAN. Send an SRT and try “Move lines 3 to 8 half a second earlier.” CueShift keeps the subtitle text in its original language. If your AI can’t fetch links, send the [English offline bundle](en/travel.json) and choose **/CueShift**, or use the [browser tool](https://muyanlabs.com/en/products/muyan/#cueshift) on your device. Arcade, community apps and publishing require a connection.
+The [English CueShift card](cards/cueshift-07-en.png) selects **/CueShift** through MUYAN. Send an SRT and try “Move lines 3 to 8 half a second earlier.” CueShift keeps the subtitle text in its original language. If your AI can’t fetch links, send the [English offline bundle](en/travel.json) and choose **/CueShift**, or use the [browser tool](https://muyanlabs.com/en/products/muyan/#cueshift) on your device. Arcade, community apps and publishing require a connection.
 
 In Studio, ask for the app file to publish. Select it on the [publishing page](https://muyan-studio.entrpy.workers.dev/#publish), review the full text and confirm publication. After verification the browser downloads your card. Anyone can copy a public app. Keep the encrypted management file and password separately for future updates or removal.
 
