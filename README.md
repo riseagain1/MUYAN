@@ -14,7 +14,9 @@ MUYAN 是 Muyan Labs 做的应用入口。想玩游戏，去 Arcade 看看。想
 | 繁體中文 | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-hk.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-08-hk.png) | [對軸](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-hk.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-07-hk.png) | [travel.json](hk/travel.json) |
 | English | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-en.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-08-en.png) | [CueShift](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-en.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-07-en.png) | [travel.json](en/travel.json) |
 
-**MUYAN v0.6.7**　想看有没有新版，单发 **/检查沐衍更新**。看到可用版本后发 **/更新沐衍**，就能在这段对话里换到新版。旧菜单没有版本号时，先发 **/刷新沐衍**。不用重新下载卡片。
+**MUYAN v0.6.8**　想看有没有新版，单发 **/检查沐衍更新**。看到可用版本后发 **/更新沐衍**，就能在这段对话里换到新版。旧菜单没有版本号时，先发 **/刷新沐衍**。不用重新下载卡片。
+
+在同一段对话里长期使用时，MUYAN、Studio 和对轴各自检查更新。距上次检查满 72 小时后，下一次使用时尝试查新。没有可靠时间时按每 50 条用户消息检查。联网可用且发现新版才提示。可直接回复「现在更新」「稍后提醒」「跳过此版本」，也可说「关闭更新提醒」。在对应应用中单发 `/检查Studio更新` 或 `/检查对轴更新` 可随时手查。
 
 联网入口支持可选的匿名启动计数。允许后台请求的 AI 宿主只发送固定的入口类型、协议版本和语言，不附带对话、文件或用户标识。可以告诉 AI「不要发送匿名统计」。离线包不联网。
 
@@ -52,7 +54,7 @@ AI 读不到卡或链接时，去[游戏厅帮助](https://muyanlabs.com/product
 
 只想发给朋友？用 **/制卡** 取得原件，下载[离线制卡机](https://github.com/riseagain1/MUYAN/raw/refs/heads/main/studio/MUYAN-Issue.html)，在浏览器中打开，导入文件并保存 PNG。文件留在本机，持卡人能读到完整规则。只有支持网页操作的 AI 在你审阅并明确授权后，才可代办公开发行。
 
-[Studio 简体离线卡](cards/studio-0.6.0.png) · [Studio 应用文件](releases/0.6.0/studio.yan.json) · [制作指南](docs/studio.md) · [发行与管理](docs/publishing.md)
+[Studio 简体离线卡](cards/studio-0.6.0.png) · [Studio 应用文件](releases/0.6.1/studio.yan.json) · [制作指南](docs/studio.md) · [发行与管理](docs/publishing.md)
 
 ## 更多应用
 
@@ -73,7 +75,7 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 05 系列原图仍可下载。入口卡有[简体](cards/muyan-pass-05-zh.png)、[繁體](cards/muyan-pass-05-hk.png)和 [English](cards/muyan-pass-05-en.png) 三版，对轴启动卡也保留了[简体](cards/cueshift-zh.png)、[繁體](cards/cueshift-hk.png)和 [English](cards/cueshift-en.png) 三版。
 
-入口卡原图内置离线快照，01 为 0.2.0，02 为 0.6.0，03 和 04 都是 0.6.1。05 和 06 内置同语种的 0.6.1 快照。07 和 08 都内置 0.6.3 离线菜单。上表单独提供 0.6.7 离线包。截图可能丢失快照。离线可用对轴、Studio 的本地功能和上面四个应用。MUYAN 离线包不含游戏厅。加载游戏、使用社区和公开发行需要联网。
+入口卡原图内置离线快照，01 为 0.2.0，02 为 0.6.0，03 和 04 都是 0.6.1。05 和 06 内置同语种的 0.6.1 快照。07 和 08 都内置 0.6.3 离线菜单。上表单独提供 0.6.8 离线包。截图可能丢失快照。离线可用对轴、Studio 的本地功能和上面四个应用。MUYAN 离线包不含游戏厅。加载游戏、使用社区和公开发行需要联网。
 
 原来的[对轴联网启动卡](cards/cueshift.png)仍通过兼容入口打开简体版。更早的[对轴双码卡](cards/archive/cueshift-my1-1.0.0.png)保留在归档中，仍可按 [MY1 离线卡](docs/card-1.md)读取。
 
@@ -89,7 +91,9 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 ## 香港繁體中文
 
-**MUYAN v0.6.7**　單獨傳送 **/檢查沐衍更新**。看到可用版本後，傳送 **/更新沐衍** 即可在這段對話裏更新選單。舊選單若未顯示版本號，可先傳送 **/刷新沐衍**。毋須重新下載卡片。
+**MUYAN v0.6.8**　單獨傳送 **/檢查沐衍更新**。看到可用版本後，傳送 **/更新沐衍** 即可在這段對話裏更新選單。舊選單若未顯示版本號，可先傳送 **/刷新沐衍**。毋須重新下載卡片。
+
+在同一段對話裏長期使用時，MUYAN、Studio 和對軸分別檢查更新。相隔 72 小時後，下次使用時嘗試檢查。沒有可靠時間則每 50 則用戶訊息檢查一次。連線成功並有新版才提示。可回覆「立即更新」「稍後提醒」「略過此版本」，也可以說「關閉更新提醒」。在程式內傳送 `/檢查Studio更新` 或 `/檢查對軸更新` 可手動檢查。
 
 網上入口支援自選的匿名啟動統計。允許背景請求的 AI 宿主只傳送固定的入口類別、通訊協定版本及語言，不附帶對話、檔案或用戶識別碼。可告訴 AI「不要傳送匿名統計」。離線套件不會連線。
 
@@ -105,7 +109,9 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 ## English
 
-**MUYAN v0.6.7**　Send **/CheckMUYAN** to check for a new menu. If one is available, send **/UpdateMUYAN** to use it in this chat. If the old menu has no version number, send **/Refresh**. Keep your existing card.
+**MUYAN v0.6.8**　Send **/CheckMUYAN** to check for a new menu. If one is available, send **/UpdateMUYAN** to use it in this chat. If the old menu has no version number, send **/Refresh**. Keep your existing card.
+
+In a long chat, MUYAN, Studio and CueShift check independently on the next interaction after 72 hours, or every 50 user messages without a reliable clock. Only a verified newer version triggers an offer. Reply “Update now”, “Remind me later”, “Skip this version” or “Turn off update reminders”. Send `/CheckStudio` or `/CheckCueShift` in that app to check manually.
 
 Online launches support optional anonymous counts. A compatible host can report a fixed entry type, protocol version and language without chats, files or user IDs. You can tell your AI to skip anonymous counts. Offline bundles never connect.
 
