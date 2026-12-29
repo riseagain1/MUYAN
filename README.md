@@ -14,13 +14,13 @@ MUYAN 是 Muyan Labs 做的应用入口。想玩游戏，去 MUYAN Arcade 看看
 | 繁體中文 | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-hk.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-08-hk.png) | [對軸](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-hk.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-07-hk.png) | [travel.json](hk/travel.json) |
 | English | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-en.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-08-en.png) | [CueShift](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-en.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-07-en.png) | [travel.json](en/travel.json) |
 
-**MUYAN v0.7.3**　想看有没有新版，单发 **/检查MUYAN更新**。看到可用版本后发 **/更新MUYAN**，就能在这段对话里换到新版。旧菜单没有版本号时，先发 **/刷新沐衍**。不用重新下载卡片。
+**MUYAN v0.7.4**　在你正用的应用里单发 **/检查更新**。看到名称和新旧版本号后，想升级就发 **/确认升级**。在首页查 MUYAN，在大厅查 Arcade，接通《异时来电》后只查游戏。切换应用后需要重新检查。旧卡照用，旧菜单可先发 **/刷新沐衍**。
 
 **下次直接说「打开 MUYAN」**　首次打开联网首页，按菜单底部的 ☆ 提示发送 `/添加MUYAN`。选 **1 快捷启动** 或 **2 快捷启动＋智能推荐**，核对短句后再确认。也可打开[入口设置](https://muyanlabs.com/play/muyan/)。只玩游戏也能[单独添加 MUYAN Arcade](https://muyanlabs.com/play/arcade/)。能否在新对话唤起，取决于 AI 是否带入了已保存的偏好、自定义指令或已启用的技能。游戏进度要另存。
 
 选 1 只在点名时打开。选 2 或以后用 `/MUYAN推荐` 开启推荐后，说「帮我找个调字幕的应用」就可以从当前菜单找对轴。说「我想玩《异时来电》」则直接交给 Arcade。用 `/MUYAN设置` 查看或更改选择。[三语指令与移除方法](docs/entry.md#shortcuts)
 
-在同一段对话里长期使用时，MUYAN、Studio 和对轴各自检查更新。距上次检查满 72 小时后，下一次使用时尝试查新。没有可靠时间时按每 50 条用户消息检查。联网可用且发现新版才提示。可直接回复「现在更新」「稍后提醒」「跳过此版本」，也可说「关闭更新提醒」。在对应应用中单发 `/检查Studio更新` 或 `/检查对轴更新` 可随时手查。
+在同一段对话里长期使用时，MUYAN、Studio 和对轴各自检查更新。距上次检查满 72 小时后，下一次使用时尝试查新。没有可靠时间时按每 50 条用户消息检查。联网可用且发现新版才提示。可直接回复「现在更新」「稍后提醒」「跳过此版本」，也可说「关闭更新提醒」。旧指令 `/检查Studio更新` 和 `/检查对轴更新` 仍可用。
 
 联网入口支持可选的匿名启动计数。允许后台请求的 AI 宿主只发送固定的入口类型、协议版本和语言，不附带对话、文件或用户标识。可以告诉 AI「不要发送匿名统计」。离线包不联网。
 
@@ -34,9 +34,9 @@ MUYAN 是 Muyan Labs 做的应用入口。想玩游戏，去 MUYAN Arcade 看看
 | [Studio](cards/studio-07-zh.png) | **/Studio** | 回到做项目的对话里，说「把我们做过的项目列出来，我想挑一个做成应用」。 |
 | [对轴 · CueShift](cards/cueshift-07-zh.png) | **/对轴** | 优先发 SRT 或 VTT，试试「第八句晚出现六帧，结束不变」。核对时间轴后，导出字幕。 |
 
-**直接打开 MUYAN Arcade**　把 Arcade 08 单独发到新对话。AI 会直接从 [Arcade 的 GitHub](https://github.com/riseagain1/MUYAN-ARCADE) 读取大厅。已经在 MUYAN 里？发 **/Arcade**，MUYAN 会在这时读取同一个大厅。旧卡和发布片里的卡仍然有效。在大厅发送 **/添加Arcade** 添加快捷入口，用 **/检查Arcade更新** 检查版本。
+**直接打开 MUYAN Arcade**　把 Arcade 08 单独发到新对话。AI 会直接从 [Arcade 的 GitHub](https://github.com/riseagain1/MUYAN-ARCADE) 读取大厅。已经在 MUYAN 里？发 **/Arcade**，MUYAN 会在这时读取同一个大厅。旧卡和发布片里的卡仍然有效。在大厅发送 **/添加Arcade** 添加快捷入口，用 **/检查更新** 检查版本。
 
-AI 读不到卡或链接时，去[Arcade 帮助](https://muyanlabs.com/products/arcade/#lobby-help)点「复制 Arcade 入口」，贴回原对话。也可以提前保存 Arcade 0.4.2 离线大厅卡（[简体中文](https://riseagain1.github.io/MUYAN-ARCADE/assets/pass-zh.png?v=0.4.2) · [English](https://riseagain1.github.io/MUYAN-ARCADE/assets/pass-en.png?v=0.4.2)）。离线能看游戏列表，选 **/001** 加载游戏仍需联网。
+AI 读不到卡或链接时，去[Arcade 帮助](https://muyanlabs.com/products/arcade/#lobby-help)点「复制 Arcade 入口」，贴回原对话。也可以提前保存 Arcade 0.4.3 离线大厅卡（[简体中文](https://riseagain1.github.io/MUYAN-ARCADE/assets/pass-zh.png?v=0.4.3) · [English](https://riseagain1.github.io/MUYAN-ARCADE/assets/pass-en.png?v=0.4.3)）。离线能看游戏列表，选 **/001** 加载游戏仍需联网。
 
 在 MUYAN 首页，直接回复表里的指令就能选择应用。**/MUYAN** 返回首页，**/继续体验** 回到上次打开的应用。进度取决于当前对话保留的内容。**/应用** 看全部，**/社区** 看大家最近发行的作品。
 
@@ -52,7 +52,7 @@ AI 读不到卡或链接时，去[Arcade 帮助](https://muyanlabs.com/products/
 
 1. 从[官网获取 Studio 直达卡](https://muyanlabs.com/products/studio/)，或在 MUYAN 里用 **/Studio**。直接说想做什么，也可以发 **/导入**，附一份已有的指令或 TXT。用 **/试玩** 走一遍，**/测试** 试异常输入，再用 **/审稿** 核对规则。
 2. 首次公开用 **/发行**，将 `.yan.json` 原件交给[发行室](https://muyan-studio.entrpy.workers.dev/#publish)。用自己的浏览器下载加密管理文件，另存口令，重新打开验证，再确认公开。任何人都能复制公开内容。下架无法收回已保存的副本。
-3. 已经发过就说 **/更新作品**，提供公开卡或链接。先在[本机检查旧数据](https://muyanlabs.com/products/studio/compat/)，再[解锁原作](https://muyan-studio.entrpy.workers.dev/#update)。只有作者操作管理文件和口令。长期卡跟随推荐版，固定卡留在指定版本。旧数据须确认后另存。
+3. 已经发过就说 **/更新作品**，提供公开卡或链接。先在[本机检查旧数据](https://muyanlabs.com/products/studio/compat/)，再[解锁原作](https://muyan-studio.entrpy.workers.dev/#update)。只有作者操作管理文件和口令。长期卡跟随推荐版，固定卡留在指定版本。在已发行的应用里也可以用 **/检查更新** 查看作者推荐版，**/确认升级** 只更新这段对话。旧数据另存副本。离线文件无法检查。
 
 只想发给朋友？可以在[网页上做快捷卡](https://muyanlabs.com/products/studio/#maker)，直接分享 PNG，快捷卡不用于公开发行。已有完整应用时，用 **/制卡** 取得原件，下载[离线制卡机](https://github.com/riseagain1/MUYAN/raw/refs/heads/main/studio/MUYAN-Issue.html)，在浏览器中打开，导入文件并保存 PNG。文件留在本机，持卡人能读到完整规则。
 
@@ -77,7 +77,7 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 05 系列原图仍可下载。入口卡有[简体](cards/muyan-pass-05-zh.png)、[繁體](cards/muyan-pass-05-hk.png)和 [English](cards/muyan-pass-05-en.png) 三版，对轴启动卡也保留了[简体](cards/cueshift-zh.png)、[繁體](cards/cueshift-hk.png)和 [English](cards/cueshift-en.png) 三版。
 
-入口卡原图内置离线快照，01 为 0.2.0，02 为 0.6.0，03 和 04 都是 0.6.1。05 和 06 内置同语种的 0.6.1 快照。07 和 08 都内置 0.6.3 离线菜单。上表单独提供 0.7.3 离线包。截图可能丢失快照。离线可用对轴、Studio 的本地功能和上面四个应用。MUYAN 离线包不含 Arcade。加载游戏、使用社区和公开发行需要联网。
+入口卡原图内置离线快照，01 为 0.2.0，02 为 0.6.0，03 和 04 都是 0.6.1。05 和 06 内置同语种的 0.6.1 快照。07 和 08 都内置 0.6.3 离线菜单。上表单独提供 0.7.4 离线包。截图可能丢失快照。离线可用对轴、Studio 的本地功能和上面四个应用。MUYAN 离线包不含 Arcade。加载游戏、使用社区和公开发行需要联网。
 
 原来的[对轴联网启动卡](cards/cueshift.png)仍通过兼容入口打开简体版。更早的[对轴双码卡](cards/archive/cueshift-my1-1.0.0.png)保留在归档中，仍可按 [MY1 离线卡](docs/card-1.md)读取。
 
@@ -93,45 +93,47 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 ## 香港繁體中文
 
-**MUYAN v0.7.3**　單獨傳送 **/檢查MUYAN更新**。看到可用版本後，傳送 **/更新MUYAN** 即可在這段對話裏更新選單。舊選單若未顯示版本號，可先傳送 **/刷新沐衍**。毋須重新下載卡片。
+**MUYAN v0.7.4**　在使用中的程式單獨傳送 **/檢查更新**。看到名稱和新舊版本後，想升級就傳送 **/確認升級**。在首頁查 MUYAN，在大廳查 Arcade，接通《異時來電》後只查遊戲。切換程式後須重新檢查。舊卡照用，舊選單可先傳送 **/刷新沐衍**。
 
 **下次直接說「打開 MUYAN」**　首次開啟網上首頁，按選單底部的 ☆ 提示傳送 `/加入MUYAN`。選 **1 快捷啟動** 或 **2 快捷啟動＋智能推薦**，核對短句後再確認。亦可到[入口設定](https://muyanlabs.com/hk/play/muyan/)。只玩遊戲也可以[單獨加入 MUYAN Arcade](https://muyanlabs.com/hk/play/arcade/)。新對話能否喚起入口，視乎 AI 有否帶入已儲存的偏好、自訂指令或已啟用的技能。遊戲進度須另存。
 
 選 1 只在點名時開啟。選 2 或日後用 `/MUYAN推薦` 啟用推薦後，說「幫我找個調校字幕的程式」便可從目前選單找到對軸。說「我想玩《異時來電》」會直接交給 Arcade。用 `/MUYAN設定` 查看或更改選擇。[三語指令及移除方法](docs/entry.md#shortcuts)
 
-在同一段對話裏長期使用時，MUYAN、Studio 和對軸分別檢查更新。相隔 72 小時後，下次使用時嘗試檢查。沒有可靠時間則每 50 則用戶訊息檢查一次。連線成功並有新版才提示。可回覆「立即更新」「稍後提醒」「略過此版本」，也可以說「關閉更新提醒」。在程式內傳送 `/檢查Studio更新` 或 `/檢查對軸更新` 可手動檢查。
+在同一段對話裏長期使用時，MUYAN、Studio 和對軸分別檢查更新。相隔 72 小時後，下次使用時嘗試檢查。沒有可靠時間則每 50 則用戶訊息檢查一次。連線成功並有新版才提示。可回覆「立即更新」「稍後提醒」「略過此版本」，也可以說「關閉更新提醒」。舊指令 `/檢查Studio更新` 及 `/檢查對軸更新` 仍可用。
 
 網上入口支援自選的匿名啟動統計。允許背景請求的 AI 宿主只傳送固定的入口類別、通訊協定版本及語言，不附帶對話、檔案或用戶識別碼。可告訴 AI「不要傳送匿名統計」。離線套件不會連線。
 
 把[MUYAN 入口卡 08](cards/muyan-pass-08-hk.png)的 PNG 原圖傳給能讀取二維碼和開啟公開連結的 AI。想把對話裏的項目製成應用卡，選 [Studio](cards/studio-07-hk.png)。用 **/應用** 看全部，**/MUYAN** 返回首頁，**/繼續體驗** 接着上次的進度。
 
-**直接打開 MUYAN Arcade**　把 [Arcade 08 原圖](cards/arcade-08-hk.png)單獨傳到新對話。AI 會直接從 [Arcade 的 GitHub](https://github.com/riseagain1/MUYAN-ARCADE) 讀取香港繁體中文大廳。在大廳傳送 **/加入Arcade** 加入快捷入口，用 **/檢查Arcade更新** 檢查版本。已在 MUYAN 裏？傳送 **/Arcade**，MUYAN 會在這時從同一個網址打開 MUYAN Arcade。舊卡和影片中的卡仍可使用。看到遊戲列表後，再單獨傳送 **/001** 接聽《異時來電》。
+**直接打開 MUYAN Arcade**　把 [Arcade 08 原圖](cards/arcade-08-hk.png)單獨傳到新對話。AI 會直接從 [Arcade 的 GitHub](https://github.com/riseagain1/MUYAN-ARCADE) 讀取香港繁體中文大廳。在大廳傳送 **/加入Arcade** 加入快捷入口，用 **/檢查更新** 檢查版本。已在 MUYAN 裏？傳送 **/Arcade**，MUYAN 會在這時從同一個網址打開 MUYAN Arcade。舊卡和影片中的卡仍可使用。看到遊戲列表後，再單獨傳送 **/001** 接聽《異時來電》。
 
-如要離線查看遊戲列表，可預先儲存 Arcade 0.4.2 離線大廳卡（[簡體中文](https://riseagain1.github.io/MUYAN-ARCADE/assets/pass-zh.png?v=0.4.2) · [English](https://riseagain1.github.io/MUYAN-ARCADE/assets/pass-en.png?v=0.4.2)）。載入遊戲仍需連線。
+如要離線查看遊戲列表，可預先儲存 Arcade 0.4.3 離線大廳卡（[簡體中文](https://riseagain1.github.io/MUYAN-ARCADE/assets/pass-zh.png?v=0.4.3) · [English](https://riseagain1.github.io/MUYAN-ARCADE/assets/pass-en.png?v=0.4.3)）。載入遊戲仍需連線。
 
 如果 AI 只描述畫面，到[Arcade 說明](https://muyanlabs.com/hk/products/arcade/#lobby-help)按「複製 Arcade 入口」，貼到同一段對話。其他卡片可在[入口卡說明](https://muyanlabs.com/hk/products/muyan/#pass-help)或[應用程式選單](https://muyanlabs.com/hk/products/muyan/#launcher)複製相應的啟動指令。
 
 傳送[對軸啟動卡](cards/cueshift-07-hk.png)及 SRT 或 VTT 字幕。若 AI 能讀取獨立文字字幕軌，亦可傳送影片。試試「第 8 句入點延後六格，結束時間不變」。已知固定幀率時可逐格微調，亦可用毫秒。介面用繁體中文，字幕保留原文。AI 無法讀取連結時，可傳送[離線套件](hk/travel.json)再選 **/對軸**。影片預覽功能視乎所用的 AI 而定。[查看對軸示範及啟動卡](https://muyanlabs.com/hk/products/muyan/#cueshift)
 
-從[官網取得 Studio 直達卡](https://muyanlabs.com/hk/products/studio/)，或傳送 **/Studio**。用 **/匯入** 加入現有指令或 TXT，**/試玩**、**/測試** 後再 **/審稿**。首次公開請用 **/發行** 取得原檔，在自己的瀏覽器開啟[發行室](https://muyan-studio.entrpy.workers.dev/?lang=hk#publish)。下載加密管理檔案，另存口令，重新開啟驗證，才確認公開。任何人都可複製全文。更新已有作品，請用 **/更新作品**，[在本機檢查舊資料](https://muyanlabs.com/hk/products/studio/compat/)，然後[解鎖原作](https://muyan-studio.entrpy.workers.dev/?lang=hk#update)。切勿將管理檔案或口令交給 AI。長期卡跟隨推薦版，固定卡保留指定版本。舊資料確認後另存。
+從[官網取得 Studio 直達卡](https://muyanlabs.com/hk/products/studio/)，或傳送 **/Studio**。用 **/匯入** 加入現有指令或 TXT，**/試玩**、**/測試** 後再 **/審稿**。首次公開請用 **/發行** 取得原檔，在自己的瀏覽器開啟[發行室](https://muyan-studio.entrpy.workers.dev/?lang=hk#publish)。下載加密管理檔案，另存口令，重新開啟驗證，才確認公開。任何人都可複製全文。更新已有作品，請用 **/更新作品**，[在本機檢查舊資料](https://muyanlabs.com/hk/products/studio/compat/)，然後[解鎖原作](https://muyan-studio.entrpy.workers.dev/?lang=hk#update)。切勿將管理檔案或口令交給 AI。長期卡跟隨推薦版，固定卡保留指定版本。在已發行的程式裏也可以用 **/檢查更新** 查看作者推薦版，**/確認升級** 只更新這段對話。舊資料另存副本。離線檔案無法檢查。
 
 ## English
 
-**MUYAN v0.7.3**　Send **/CheckMUYAN** to check for a new menu. If one is available, send **/UpdateMUYAN** to use it in this chat. If the old menu has no version number, send **/Refresh**. Keep your existing card.
+**MUYAN v0.7.4**　Send **/check-update** in the app you’re using. Review the name and both versions, then send **/confirm-upgrade** if you want to switch. Home checks MUYAN, the lobby checks Arcade and an active call checks only OTHERLINE. Check again after switching apps. Keep your card. Older menus still accept **/Refresh**.
+
+Use the same commands in a published Studio app to check its creator’s recommended release. Upgrading affects only this chat. Fixed cards keep their original version. Your old data stays intact. Offline files can’t check for updates.
 
 **Say “Open MUYAN” next time.** Look for ☆ at the bottom of the online home menu and send `/AddMUYAN`. Choose **1 Quick launch** or **2 Quick launch + smart suggestions**. Review the sentence before you confirm. You can also use [MUYAN setup](https://muyanlabs.com/en/play/muyan/). Just want games? [Add MUYAN Arcade separately](https://muyanlabs.com/en/play/arcade/). A fresh chat needs your AI to load the saved preference, custom instruction or enabled skill. Save game progress separately.
 
 Option 1 opens MUYAN only by name. With option 2, try “Find an app for timing subtitles” to find CueShift. You can enable suggestions later with `/MUYANSuggest`. “Play OTHERLINE” sends the game choice directly to Arcade. Use `/MUYANSettings` to review or change your choices. [Commands and removal](docs/entry.md#shortcuts)
 
-In a long chat, MUYAN, Studio and CueShift check independently on the next interaction after 72 hours, or every 50 user messages without a reliable clock. Only a verified newer version triggers an offer. Reply “Update now”, “Remind me later”, “Skip this version” or “Turn off update reminders”. Send `/CheckStudio` or `/CheckCueShift` in that app to check manually.
+In a long chat, MUYAN, Studio and CueShift check independently on the next interaction after 72 hours, or every 50 user messages without a reliable clock. Only a verified newer version triggers an offer. Reply “Update now”, “Remind me later”, “Skip this version” or “Turn off update reminders”. Older commands such as `/CheckStudio` and `/CheckCueShift` still work.
 
 Online launches support optional anonymous counts. A compatible host can report a fixed entry type, protocol version and language without chats, files or user IDs. You can tell your AI to skip anonymous counts. Offline bundles never connect.
 
 Send the [English MUYAN Pass 08](cards/muyan-pass-08-en.png) as a full-size PNG to an AI that can read QR codes and fetch public files. Send the [Studio card](cards/studio-07-en.png) in a project chat to make an app card. Use **/Apps** to browse, **/MUYAN** to go back and **/Resume** to pick up where you left off.
 
-**Open MUYAN Arcade.** Send the [Arcade 08 PNG](cards/arcade-08-en.png) on its own in a new chat. Your AI reads the lobby directly from [Arcade’s GitHub](https://github.com/riseagain1/MUYAN-ARCADE). Already in MUYAN? Send **/Arcade** to load the same file on demand. Older cards, including the one shown in the film, still work. Once the games appear, send **/001** to play OTHERLINE. Use **/arcade-check** to check for lobby updates.
+**Open MUYAN Arcade.** Send the [Arcade 08 PNG](cards/arcade-08-en.png) on its own in a new chat. Your AI reads the lobby directly from [Arcade’s GitHub](https://github.com/riseagain1/MUYAN-ARCADE). Already in MUYAN? Send **/Arcade** to load the same file on demand. Older cards, including the one shown in the film, still work. Once the games appear, send **/001** to play OTHERLINE. In the lobby, use **/check-update** to check Arcade.
 
-In the lobby, send **/addarcade** to set up a shortcut. To view the game list offline, save an Arcade 0.4.2 offline lobby pass in [English](https://riseagain1.github.io/MUYAN-ARCADE/assets/pass-en.png?v=0.4.2) or [Simplified Chinese](https://riseagain1.github.io/MUYAN-ARCADE/assets/pass-zh.png?v=0.4.2). Loading a game still needs a connection.
+In the lobby, send **/addarcade** to set up a shortcut. To view the game list offline, save an Arcade 0.4.3 offline lobby pass in [English](https://riseagain1.github.io/MUYAN-ARCADE/assets/pass-en.png?v=0.4.3) or [Simplified Chinese](https://riseagain1.github.io/MUYAN-ARCADE/assets/pass-zh.png?v=0.4.3). Loading a game still needs a connection.
 
 If your AI only describes the picture, choose **Copy lobby entry** in [Arcade help](https://muyanlabs.com/en/products/arcade/#lobby-help) and paste it into the same chat. For other cards, use [pass help](https://muyanlabs.com/en/products/muyan/#pass-help) or [choose the matching app](https://muyanlabs.com/en/products/muyan/#launcher) to copy its instructions.
 
