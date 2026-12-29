@@ -14,7 +14,7 @@ MUYAN 是 Muyan Labs 做的应用入口。想玩游戏，去 MUYAN Arcade 看看
 | 繁體中文 | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-hk.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-08-hk.png) | [對軸](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-hk.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-07-hk.png) | [travel.json](hk/travel.json) |
 | English | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-en.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-08-en.png) | [CueShift](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-en.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-07-en.png) | [travel.json](en/travel.json) |
 
-**MUYAN v0.7.2**　想看有没有新版，单发 **/检查MUYAN更新**。看到可用版本后发 **/更新MUYAN**，就能在这段对话里换到新版。旧菜单没有版本号时，先发 **/刷新沐衍**。不用重新下载卡片。
+**MUYAN v0.7.3**　想看有没有新版，单发 **/检查MUYAN更新**。看到可用版本后发 **/更新MUYAN**，就能在这段对话里换到新版。旧菜单没有版本号时，先发 **/刷新沐衍**。不用重新下载卡片。
 
 **下次直接说「打开 MUYAN」**　首次打开联网首页，按菜单底部的 ☆ 提示发送 `/添加MUYAN`。选 **1 快捷启动** 或 **2 快捷启动＋智能推荐**，核对短句后再确认。也可打开[入口设置](https://muyanlabs.com/play/muyan/)。只玩游戏也能[单独添加 MUYAN Arcade](https://muyanlabs.com/play/arcade/)。能否在新对话唤起，取决于 AI 是否带入了已保存的偏好、自定义指令或已启用的技能。游戏进度要另存。
 
@@ -50,15 +50,13 @@ AI 读不到卡或链接时，去[Arcade 帮助](https://muyanlabs.com/products/
 
 ## 做一张自己的卡
 
-1. 从[官网获取 Studio 直达卡](https://muyanlabs.com/products/studio/)，或在 MUYAN 里用 **/Studio** 选项目，**/试玩** 走一遍，**/修改** 调整。用 **/审稿** 检查完整规则，尤其是示例里有没有私人材料。
-2. 想公开就发 **/发行**，拿到一个 `.yan.json` 应用文件或完整的应用 JSON。到[发行页](https://muyan-studio.entrpy.workers.dev/#publish)点「选择应用文件」，选中它就能预览。无需注册、发行码或重填资料。
-3. 核对署名和全文，确认公开发行。页面回读原件，核验通过后浏览器会尝试下载 PNG。没收到图片，请点「保存联网卡」。可以分享原图或领卡链接。
+1. 从[官网获取 Studio 直达卡](https://muyanlabs.com/products/studio/)，或在 MUYAN 里用 **/Studio**。直接说想做什么，也可以发 **/导入**，附一份已有的指令或 TXT。用 **/试玩** 走一遍，**/测试** 试异常输入，再用 **/审稿** 核对规则。
+2. 首次公开用 **/发行**，将 `.yan.json` 原件交给[发行室](https://muyan-studio.entrpy.workers.dev/#publish)。用自己的浏览器下载加密管理文件，另存口令，重新打开验证，再确认公开。任何人都能复制公开内容。下架无法收回已保存的副本。
+3. 已经发过就说 **/更新作品**，提供公开卡或链接。先在[本机检查旧数据](https://muyanlabs.com/products/studio/compat/)，再[解锁原作](https://muyan-studio.entrpy.workers.dev/#update)。只有作者操作管理文件和口令。长期卡跟随推荐版，固定卡留在指定版本。旧数据须确认后另存。
 
-**公开版可被任何人阅读和保存。** 要日后更新或下架，请用自己的浏览器发行，在关页前保存加密管理文件，单独记住口令。下架无法收回别人已存的副本。
+只想发给朋友？可以在[网页上做快捷卡](https://muyanlabs.com/products/studio/#maker)，直接分享 PNG，快捷卡不用于公开发行。已有完整应用时，用 **/制卡** 取得原件，下载[离线制卡机](https://github.com/riseagain1/MUYAN/raw/refs/heads/main/studio/MUYAN-Issue.html)，在浏览器中打开，导入文件并保存 PNG。文件留在本机，持卡人能读到完整规则。
 
-只想发给朋友？可以在[网页上做快捷卡](https://muyanlabs.com/products/studio/#maker)，直接分享 PNG，快捷卡不用于公开发行。已有完整应用时，用 **/制卡** 取得原件，下载[离线制卡机](https://github.com/riseagain1/MUYAN/raw/refs/heads/main/studio/MUYAN-Issue.html)，在浏览器中打开，导入文件并保存 PNG。文件留在本机，持卡人能读到完整规则。只有支持网页操作的 AI 在你审阅并明确授权后，才可代办公开发行。
-
-[Studio 简体离线卡](cards/studio-0.6.0.png) · [Studio 应用文件](releases/0.6.1/studio.yan.json) · [制作指南](docs/studio.md) · [发行与管理](docs/publishing.md)
+[Studio 简体离线卡](cards/studio-0.6.0.png) · [Studio 应用文件](releases/0.7.0/studio.yan.json) · [制作指南](docs/studio.md) · [发行与管理](docs/publishing.md)
 
 ## 更多应用
 
@@ -79,7 +77,7 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 05 系列原图仍可下载。入口卡有[简体](cards/muyan-pass-05-zh.png)、[繁體](cards/muyan-pass-05-hk.png)和 [English](cards/muyan-pass-05-en.png) 三版，对轴启动卡也保留了[简体](cards/cueshift-zh.png)、[繁體](cards/cueshift-hk.png)和 [English](cards/cueshift-en.png) 三版。
 
-入口卡原图内置离线快照，01 为 0.2.0，02 为 0.6.0，03 和 04 都是 0.6.1。05 和 06 内置同语种的 0.6.1 快照。07 和 08 都内置 0.6.3 离线菜单。上表单独提供 0.7.2 离线包。截图可能丢失快照。离线可用对轴、Studio 的本地功能和上面四个应用。MUYAN 离线包不含 Arcade。加载游戏、使用社区和公开发行需要联网。
+入口卡原图内置离线快照，01 为 0.2.0，02 为 0.6.0，03 和 04 都是 0.6.1。05 和 06 内置同语种的 0.6.1 快照。07 和 08 都内置 0.6.3 离线菜单。上表单独提供 0.7.3 离线包。截图可能丢失快照。离线可用对轴、Studio 的本地功能和上面四个应用。MUYAN 离线包不含 Arcade。加载游戏、使用社区和公开发行需要联网。
 
 原来的[对轴联网启动卡](cards/cueshift.png)仍通过兼容入口打开简体版。更早的[对轴双码卡](cards/archive/cueshift-my1-1.0.0.png)保留在归档中，仍可按 [MY1 离线卡](docs/card-1.md)读取。
 
@@ -95,7 +93,7 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 ## 香港繁體中文
 
-**MUYAN v0.7.2**　單獨傳送 **/檢查MUYAN更新**。看到可用版本後，傳送 **/更新MUYAN** 即可在這段對話裏更新選單。舊選單若未顯示版本號，可先傳送 **/刷新沐衍**。毋須重新下載卡片。
+**MUYAN v0.7.3**　單獨傳送 **/檢查MUYAN更新**。看到可用版本後，傳送 **/更新MUYAN** 即可在這段對話裏更新選單。舊選單若未顯示版本號，可先傳送 **/刷新沐衍**。毋須重新下載卡片。
 
 **下次直接說「打開 MUYAN」**　首次開啟網上首頁，按選單底部的 ☆ 提示傳送 `/加入MUYAN`。選 **1 快捷啟動** 或 **2 快捷啟動＋智能推薦**，核對短句後再確認。亦可到[入口設定](https://muyanlabs.com/hk/play/muyan/)。只玩遊戲也可以[單獨加入 MUYAN Arcade](https://muyanlabs.com/hk/play/arcade/)。新對話能否喚起入口，視乎 AI 有否帶入已儲存的偏好、自訂指令或已啟用的技能。遊戲進度須另存。
 
@@ -115,11 +113,11 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 傳送[對軸啟動卡](cards/cueshift-07-hk.png)及 SRT 或 VTT 字幕。若 AI 能讀取獨立文字字幕軌，亦可傳送影片。試試「第 8 句入點延後六格，結束時間不變」。已知固定幀率時可逐格微調，亦可用毫秒。介面用繁體中文，字幕保留原文。AI 無法讀取連結時，可傳送[離線套件](hk/travel.json)再選 **/對軸**。影片預覽功能視乎所用的 AI 而定。[查看對軸示範及啟動卡](https://muyanlabs.com/hk/products/muyan/#cueshift)
 
-先從[官網取得 Studio 直達卡](https://muyanlabs.com/hk/products/studio/)，或在 MUYAN 裏傳送 **/Studio**。要公開作品，傳送 **/發行** 取得應用程式檔案或完整 JSON。請用自己的瀏覽器開啟[發行室（簡體中文）](https://muyan-studio.entrpy.workers.dev/#publish)，核對署名與全文後再確認。任何人都能複製公開內容。未收到 PNG 時按「保存联网卡」。離開前儲存加密管理檔案，口令另存。
+從[官網取得 Studio 直達卡](https://muyanlabs.com/hk/products/studio/)，或傳送 **/Studio**。用 **/匯入** 加入現有指令或 TXT，**/試玩**、**/測試** 後再 **/審稿**。首次公開請用 **/發行** 取得原檔，在自己的瀏覽器開啟[發行室](https://muyan-studio.entrpy.workers.dev/?lang=hk#publish)。下載加密管理檔案，另存口令，重新開啟驗證，才確認公開。任何人都可複製全文。更新已有作品，請用 **/更新作品**，[在本機檢查舊資料](https://muyanlabs.com/hk/products/studio/compat/)，然後[解鎖原作](https://muyan-studio.entrpy.workers.dev/?lang=hk#update)。切勿將管理檔案或口令交給 AI。長期卡跟隨推薦版，固定卡保留指定版本。舊資料確認後另存。
 
 ## English
 
-**MUYAN v0.7.2**　Send **/CheckMUYAN** to check for a new menu. If one is available, send **/UpdateMUYAN** to use it in this chat. If the old menu has no version number, send **/Refresh**. Keep your existing card.
+**MUYAN v0.7.3**　Send **/CheckMUYAN** to check for a new menu. If one is available, send **/UpdateMUYAN** to use it in this chat. If the old menu has no version number, send **/Refresh**. Keep your existing card.
 
 **Say “Open MUYAN” next time.** Look for ☆ at the bottom of the online home menu and send `/AddMUYAN`. Choose **1 Quick launch** or **2 Quick launch + smart suggestions**. Review the sentence before you confirm. You can also use [MUYAN setup](https://muyanlabs.com/en/play/muyan/). Just want games? [Add MUYAN Arcade separately](https://muyanlabs.com/en/play/arcade/). A fresh chat needs your AI to load the saved preference, custom instruction or enabled skill. Save game progress separately.
 
@@ -139,6 +137,6 @@ If your AI only describes the picture, choose **Copy lobby entry** in [Arcade he
 
 The [English CueShift card](cards/cueshift-07-en.png) opens **/CueShift**. Attach an SRT or VTT file and try “Cue 8 start 6 frames later”. Frame edits require a known constant frame rate. You can also specify milliseconds. If your AI cannot read links, send the [offline bundle](en/travel.json) and choose **/CueShift**. Use a video only if your AI can read a separate text track. For burned-in captions, supply the original subtitle file. Previews and file exports depend on your AI tools. [See the CueShift demo and launch card](https://muyanlabs.com/en/products/muyan/#cueshift). Games, community apps and publishing require a connection.
 
-Get the [Studio card](https://muyanlabs.com/en/products/studio/) or send **/Studio** in MUYAN. Ask for the app file (.yan.json) or its full JSON. In your own browser, open the [publishing desk (Simplified Chinese)](https://muyan-studio.entrpy.workers.dev/#publish), review the full text and author credit, then confirm. Anyone can read and copy a published app. If the PNG does not download after verification, click “保存联网卡”. Save the encrypted management file before leaving and keep the passphrase separately for updates or removal.
+Get the [Studio card](https://muyanlabs.com/en/products/studio/) or send **/Studio**. Use **/Import** with existing instructions or a TXT file, then **/Try**, **/Test** and **/Review**. For a first release, **/Publish** gives you an app file. Open the [publishing desk](https://muyan-studio.entrpy.workers.dev/?lang=en#publish) in your own browser. Download the encrypted management file, keep its passphrase separately and reopen it to verify your backup before confirming. Anyone can copy a published app. For an existing release use **/UpdateApp**, [test old data locally](https://muyanlabs.com/en/products/studio/compat/) and [unlock the original](https://muyan-studio.entrpy.workers.dev/?lang=en#update). Keep management files and passphrases out of chat. Live cards follow the recommended version. Fixed cards stay pinned. Save migrated data as a separate copy after review.
 
 [Made by Muyan Labs](https://muyanlabs.com/)

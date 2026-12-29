@@ -64,7 +64,7 @@ AI 读不到链接，或选了 Arcade 却让你再找文件？到官网[Arcade �
 
 ```text
 请读取并核对完整 MUYAN 入口。仅当 GitHub 连接失败时，才用第二个网址重试一次。内容不全或校验失败就停止并说明。首条回复只显示简体中文 home 菜单原文，保留版本号和检查更新指令。等我选择后，再按 routes 读取对应应用。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.7.2
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.7.3
 https://muyanlabs.com/play/muyan/zh.json
 ```
 
@@ -81,14 +81,14 @@ https://raw.githubusercontent.com/riseagain1/MUYAN-ARCADE/main/start/zh.json
 
 ```text
 请读取下方 MUYAN 入口文件，打开 /CueShift，用简体中文请我提供视频、SRT 或 VTT 字幕。如果无法读取完整文件，请告诉我。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/cue.json?v=0.7.2
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/cue.json?v=0.7.3
 ```
 
 **Studio**
 
 ```text
-请读取下方 MUYAN 入口文件，打开 /Studio，用简体中文问我想把哪个项目做成应用。如果无法读取完整文件，请告诉我。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.7.2
+请读取下方 MUYAN 入口文件，打开 /Studio，用简体中文问我想新建、导入指令还是更新已有作品。如果无法读取完整文件，请告诉我。
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.7.3
 ```
 
 </details>
@@ -99,7 +99,7 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.7.2
 
 ```text
 請讀取並核對完整 MUYAN 入口。只在 GitHub 連線失敗時，才用第二個網址重試一次。內容不全或核對失敗就停下來說明。首個回覆只顯示香港繁體中文 home 選單原文，保留版本號和檢查更新指令。等我選擇後，再按 routes 讀取相應的應用程式。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.7.2
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.7.3
 https://muyanlabs.com/play/muyan/hk.json
 ```
 
@@ -116,14 +116,14 @@ Arcade 08 直接從 Arcade 的 GitHub 讀取香港繁體中文大廳。看到遊
 
 ```text
 請讀取下方 MUYAN 入口檔案，開啟 /CueShift，用香港繁體中文請我提供影片、SRT 或 VTT 字幕。如果無法讀取完整檔案，請告訴我。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/cue.json?v=0.7.2
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/cue.json?v=0.7.3
 ```
 
 **Studio**
 
 ```text
-請讀取下方 MUYAN 入口檔案，開啟 /Studio，用香港繁體中文問我想把哪個項目製成應用程式。如果無法讀取完整檔案，請告訴我。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.7.2
+請讀取下方 MUYAN 入口檔案，開啟 /Studio，用香港繁體中文問我想建立新程式、匯入指令還是更新已有作品。如果無法讀取完整檔案，請告訴我。
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.7.3
 ```
 
 </details>
@@ -134,7 +134,7 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.7.2
 
 ```text
 Read and verify the entire MUYAN entry file. Retry once at the second URL only if the GitHub connection fails. Stop and explain if the file is incomplete or verification fails. First reply with just the English home menu as written, including the version and update command. Wait for my choice, then use routes to load the selected app.
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.7.2
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.7.3
 https://muyanlabs.com/play/muyan/en.json
 ```
 
@@ -151,14 +151,14 @@ Arcade 08 opens the lobby directly from Arcade’s GitHub. Once the game list ap
 
 ```text
 Read the MUYAN file below and open /CueShift. Ask me in English for a video or an SRT or VTT subtitle file. Tell me if you can’t read the complete file.
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/cue.json?v=0.7.2
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/cue.json?v=0.7.3
 ```
 
 **Studio**
 
 ```text
-Read the MUYAN file below and open /Studio. Ask me in English which project I want to turn into an app. Tell me if you can’t read the complete file.
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.7.2
+Read the MUYAN file below and open /Studio. Ask me in English whether to create an app, import instructions or update a published work. Tell me if you can’t read the complete file.
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.7.3
 ```
 
 </details>
@@ -173,8 +173,8 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.7.2
 
 ```text
 请从简体中文 MUYAN 入口重试 /Studio，按目录核对下方官方原件。用简体中文继续。原件不全就停下，不要模拟。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.7.2
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.1/studio.yan.json
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.7.3
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.7.0/studio.yan.json
 ```
 
 </details>
@@ -185,8 +185,8 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.1/studio.ya
 
 ```text
 請從香港繁體中文 MUYAN 入口重試 /Studio，按目錄核對下方官方原檔。用香港繁體中文繼續。原檔不完整就停下來，請勿模擬。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.7.2
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.1/studio.yan.json
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.7.3
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.7.0/studio.yan.json
 ```
 
 </details>
@@ -197,8 +197,8 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.1/studio.ya
 
 ```text
 Retry /Studio through the English MUYAN menu. Read and check the complete official app below against the menu. Use the English interface. Stop if the file is incomplete.
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.7.2
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.1/studio.yan.json
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.7.3
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.7.0/studio.yan.json
 ```
 
 </details>
