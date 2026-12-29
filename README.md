@@ -28,7 +28,7 @@ MUYAN 是 Muyan Labs 做的应用入口。想玩游戏，去 Arcade 看看。想
 | --- | --- | --- |
 | [Arcade 08](cards/arcade-08-zh.png) | **/Arcade** | 看到游戏列表后，单发 **/001** 接听《异时来电》。 |
 | [Studio](cards/studio-07-zh.png) | **/Studio** | 回到做项目的对话里，说「把我们做过的项目列出来，我想挑一个做成应用」。 |
-| [对轴 · CueShift](cards/cueshift-07-zh.png) | **/对轴** | 传视频或 SRT、VTT，试试「第八句晚出现六帧，结束不变」。核对时间轴后，导出字幕。 |
+| [对轴 · CueShift](cards/cueshift-07-zh.png) | **/对轴** | 优先发 SRT 或 VTT，试试「第八句晚出现六帧，结束不变」。核对时间轴后，导出字幕。 |
 
 **直接进游戏厅**　把 Arcade 08 单独发到新对话。AI 会直接从 [Arcade 的 GitHub](https://github.com/riseagain1/MUYAN-ARCADE) 读取大厅。已经在 MUYAN 里？发 **/Arcade**，MUYAN 会在这时读取同一个游戏厅。旧卡和发布片里的卡仍然有效。想检查大厅版本，发 **/检查大厅更新**。
 
@@ -38,7 +38,7 @@ AI 读不到卡或链接时，去[游戏厅帮助](https://muyanlabs.com/product
 
 ## 让朋友用自己的材料试一次
 
-你修好了采访的字幕，朋友也想试试。把[对轴启动卡](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-zh.png)发给他。他在自己的 AI 对话里打开对轴，传自己的视频或字幕。卡上只有启动信息，你的视频、台词和私聊都留在你这里。
+你修好了采访的字幕，朋友也想试试。把[对轴启动卡](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-zh.png)发给他。他在自己的 AI 对话里打开对轴，传自己的 SRT 或 VTT 字幕。AI 能读取视频中的独立文字轨时也可以发视频。对于压在画面里的字幕，请提供原字幕文件。卡上只有启动信息，你的视频、台词和私聊都留在你这里。
 
 这张卡需要联网。MUYAN 按卡片语言从 [CueShift 开源仓库](https://github.com/riseagain1/CueShift)读取对应版本。AI 停在首页时，回复 **/CueShift**。读不到链接时，可以把同语种的离线包和字幕一起发给 AI。
 
@@ -46,13 +46,13 @@ AI 读不到卡或链接时，去[游戏厅帮助](https://muyanlabs.com/product
 
 ## 做一张自己的卡
 
-1. 用 **/Studio** 选项目，**/试玩** 走一遍，**/修改** 调整。用 **/审稿** 检查完整规则，尤其是示例里有没有私人材料。
-2. 想公开就发 **/发行**，拿到一个应用文件。到[发行页](https://muyan-studio.entrpy.workers.dev/#publish)点「选择应用文件」，选中它就能预览。无需注册、发行码或重填资料。
-3. 核对署名和全文，确认公开发行。页面回读原件，核验通过后自动下载 PNG。可以分享原图或领卡链接。
+1. 从[官网获取 Studio 直达卡](https://muyanlabs.com/products/studio/)，或在 MUYAN 里用 **/Studio** 选项目，**/试玩** 走一遍，**/修改** 调整。用 **/审稿** 检查完整规则，尤其是示例里有没有私人材料。
+2. 想公开就发 **/发行**，拿到一个 `.yan.json` 应用文件或完整的应用 JSON。到[发行页](https://muyan-studio.entrpy.workers.dev/#publish)点「选择应用文件」，选中它就能预览。无需注册、发行码或重填资料。
+3. 核对署名和全文，确认公开发行。页面回读原件，核验通过后浏览器会尝试下载 PNG。没收到图片，请点「保存联网卡」。可以分享原图或领卡链接。
 
 **公开版可被任何人阅读和保存。** 要日后更新或下架，请用自己的浏览器发行，在关页前保存加密管理文件，单独记住口令。下架无法收回别人已存的副本。
 
-只想发给朋友？用 **/制卡** 取得原件，下载[离线制卡机](https://github.com/riseagain1/MUYAN/raw/refs/heads/main/studio/MUYAN-Issue.html)，在浏览器中打开，导入文件并保存 PNG。文件留在本机，持卡人能读到完整规则。只有支持网页操作的 AI 在你审阅并明确授权后，才可代办公开发行。
+只想发给朋友？可以在[网页上做快捷卡](https://muyanlabs.com/products/studio/#maker)，直接分享 PNG，快捷卡不用于公开发行。已有完整应用时，用 **/制卡** 取得原件，下载[离线制卡机](https://github.com/riseagain1/MUYAN/raw/refs/heads/main/studio/MUYAN-Issue.html)，在浏览器中打开，导入文件并保存 PNG。文件留在本机，持卡人能读到完整规则。只有支持网页操作的 AI 在你审阅并明确授权后，才可代办公开发行。
 
 [Studio 简体离线卡](cards/studio-0.6.0.png) · [Studio 应用文件](releases/0.6.1/studio.yan.json) · [制作指南](docs/studio.md) · [发行与管理](docs/publishing.md)
 
@@ -105,7 +105,9 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 如果 AI 只描述畫面，到[遊戲廳說明](https://muyanlabs.com/hk/products/arcade/#lobby-help)按「複製遊戲廳入口」，貼到同一段對話。其他卡片可在[入口卡說明](https://muyanlabs.com/hk/products/muyan/#pass-help)或[應用程式選單](https://muyanlabs.com/hk/products/muyan/#launcher)複製相應的啟動指令。
 
-傳送[對軸啟動卡](cards/cueshift-07-hk.png)及影片或 SRT、VTT 字幕，試試「第 8 句入點延後六格，結束時間不變」。已知固定幀率時可逐格微調，亦可用毫秒。介面用繁體中文，字幕保留原文。AI 無法讀取連結時，可傳送[離線套件](hk/travel.json)再選 **/對軸**。影片預覽功能視乎所用的 AI 而定。[查看對軸示範及啟動卡](https://muyanlabs.com/hk/products/muyan/#cueshift)
+傳送[對軸啟動卡](cards/cueshift-07-hk.png)及 SRT 或 VTT 字幕。若 AI 能讀取獨立文字字幕軌，亦可傳送影片。試試「第 8 句入點延後六格，結束時間不變」。已知固定幀率時可逐格微調，亦可用毫秒。介面用繁體中文，字幕保留原文。AI 無法讀取連結時，可傳送[離線套件](hk/travel.json)再選 **/對軸**。影片預覽功能視乎所用的 AI 而定。[查看對軸示範及啟動卡](https://muyanlabs.com/hk/products/muyan/#cueshift)
+
+先從[官網取得 Studio 直達卡](https://muyanlabs.com/hk/products/studio/)，或在 MUYAN 裏傳送 **/Studio**。要公開作品，傳送 **/發行** 取得應用程式檔案或完整 JSON。請用自己的瀏覽器開啟[發行室（簡體中文）](https://muyan-studio.entrpy.workers.dev/#publish)，核對署名與全文後再確認。任何人都能複製公開內容。未收到 PNG 時按「保存联网卡」。離開前儲存加密管理檔案，口令另存。
 
 ## English
 
@@ -123,8 +125,8 @@ To view the game list offline, save an Arcade 0.3.3 offline lobby pass in [Engli
 
 If your AI only describes the picture, choose **Copy lobby entry** in [Arcade help](https://muyanlabs.com/en/products/arcade/#lobby-help) and paste it into the same chat. For other cards, use [pass help](https://muyanlabs.com/en/products/muyan/#pass-help) or [choose the matching app](https://muyanlabs.com/en/products/muyan/#launcher) to copy its instructions.
 
-The [English CueShift card](cards/cueshift-07-en.png) opens **/CueShift**. Attach a video or SRT or VTT file and try “Cue 8 start 6 frames later”. Frame edits require a known constant frame rate. You can also specify milliseconds. If your AI cannot read links, send the [offline bundle](en/travel.json) and choose **/CueShift**. Video previews depend on the tools available in your AI chat. [See the CueShift demo and launch card](https://muyanlabs.com/en/products/muyan/#cueshift). Games, community apps and publishing require a connection.
+The [English CueShift card](cards/cueshift-07-en.png) opens **/CueShift**. Attach an SRT or VTT file and try “Cue 8 start 6 frames later”. Frame edits require a known constant frame rate. You can also specify milliseconds. If your AI cannot read links, send the [offline bundle](en/travel.json) and choose **/CueShift**. Use a video only if your AI can read a separate text track. For burned-in captions, supply the original subtitle file. Previews and file exports depend on your AI tools. [See the CueShift demo and launch card](https://muyanlabs.com/en/products/muyan/#cueshift). Games, community apps and publishing require a connection.
 
-In Studio, ask for the app file to publish. Select it on the [publishing page](https://muyan-studio.entrpy.workers.dev/#publish), review the full text and confirm publication. After verification the browser downloads your card. Anyone can copy a public app. Keep the encrypted management file and password separately for future updates or removal.
+Get the [Studio card](https://muyanlabs.com/en/products/studio/) or send **/Studio** in MUYAN. Ask for the app file (.yan.json) or its full JSON. In your own browser, open the [publishing desk (Simplified Chinese)](https://muyan-studio.entrpy.workers.dev/#publish), review the full text and author credit, then confirm. Anyone can read and copy a published app. If the PNG does not download after verification, click “保存联网卡”. Save the encrypted management file before leaving and keep the passphrase separately for updates or removal.
 
 [Made by Muyan Labs](https://muyanlabs.com/)
