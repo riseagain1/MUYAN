@@ -1,8 +1,8 @@
-# 沐衍 · 打开第一个应用
+# MUYAN · 打开第一个应用
 
-想先看菜单，选 MUYAN 入口卡 08《万家灯火》。想直接进游戏厅，选 Arcade 08。调字幕用对轴 07，做应用用 Studio 07。每张卡都有三种语言。
+想先看菜单，选 MUYAN 入口卡 08《万家灯火》。想直接打开 MUYAN Arcade，选 Arcade 08。调字幕用对轴 07，做应用用 Studio 07。每张卡都有三种语言。
 
-| 语言 | MUYAN 入口卡 08 | 游戏厅 · Arcade 08 | 字幕 | 制卡 | MUYAN 离线包 |
+| 语言 | MUYAN 入口卡 08 | MUYAN Arcade 08 | 字幕 | 制卡 | MUYAN 离线包 |
 | --- | --- | --- | --- | --- | --- |
 | 简体中文 | [万家灯火](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-zh.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-08-zh.png) | [对轴](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-zh.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-07-zh.png) | [离线包](https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/travel.json) |
 | 香港繁體中文 | [萬家燈火](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-hk.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-08-hk.png) | [對軸](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-hk.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-07-hk.png) | [離線套件](https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/travel.json) |
@@ -14,7 +14,7 @@
 
 | 在 MUYAN 里发送 | 可以先试什么 |
 | --- | --- |
-| **/Arcade** | 打开游戏厅。看到大厅里的游戏列表后，再单发 **/001** 接听《异时来电》。只看到卡面上的一句预告，还不能确认游戏已加载。 |
+| **/Arcade** | 打开 MUYAN Arcade。看到大厅里的游戏列表后，再单发 **/001** 接听《异时来电》。只看到卡面上的一句预告，还不能确认游戏已加载。 |
 | **/Studio** | 在做项目的对话里，选一个应用，试用、修改，再做成卡。[从创作到分享](studio.md) |
 | **/对轴** · **/對軸** · **/CueShift** | 打开视频或字幕，对照时间轴调整入点和出点，检查重叠，再导出 SRT 或 WebVTT。 |
 
@@ -24,21 +24,25 @@
 
 | 操作 | [简体中文](https://muyanlabs.com/play/muyan/) | [香港繁體中文](https://muyanlabs.com/hk/play/muyan/) | [English](https://muyanlabs.com/en/play/muyan/) |
 | --- | --- | --- | --- |
-| 查看 · Review | `/沐衍设置` | `/沐衍設定` | `/MUYANSettings` |
-| 添加 · Add | `/添加沐衍` | `/加入沐衍` | `/AddMUYAN` |
-| 允许推荐 · Allow suggestions | `/沐衍推荐` | `/沐衍推薦` | `/MUYANSuggest` |
-| 仅点名 · By name only | `/关闭沐衍推荐` | `/關閉沐衍推薦` | `/MUYANQuiet` |
-| 移除 · Remove | `/移除沐衍` | `/移除沐衍` | `/RemoveMUYAN` |
-| 验证 · Try it | 打开沐衍 | 打開沐衍 | Open MUYAN |
-| 只加游戏厅 · Games only | [添加游戏厅](https://muyanlabs.com/play/arcade/) | [加入遊戲廳](https://muyanlabs.com/hk/play/arcade/) | [Add Arcade](https://muyanlabs.com/en/play/arcade/) |
+| 查看 · Review | `/MUYAN设置` | `/MUYAN設定` | `/MUYANSettings` |
+| 添加 · Add | `/添加MUYAN` | `/加入MUYAN` | `/AddMUYAN` |
+| 允许推荐 · Allow suggestions | `/MUYAN推荐` | `/MUYAN推薦` | `/MUYANSuggest` |
+| 仅点名 · By name only | `/关闭MUYAN推荐` | `/關閉MUYAN推薦` | `/MUYANQuiet` |
+| 移除 · Remove | `/移除MUYAN` | `/移除MUYAN` | `/RemoveMUYAN` |
+| 验证 · Try it | 打开 MUYAN | 打開 MUYAN | Open MUYAN |
+| 添加 Arcade | `/添加Arcade` | `/加入Arcade` | `/addarcade` |
+| 验证 Arcade | 打开 Arcade | 打開 Arcade | Open Arcade |
+| 只加 Arcade · Games only | [添加 MUYAN Arcade](https://muyanlabs.com/play/arcade/) | [加入 MUYAN Arcade](https://muyanlabs.com/hk/play/arcade/) | [Add MUYAN Arcade](https://muyanlabs.com/en/play/arcade/) |
 
-**简体中文**　首次联网打开沐衍，在首页底部找到 ☆，发送 `/添加沐衍`。等两项出现后，回复 **1 快捷启动** 或 **2 快捷启动＋智能推荐** 的编号。也可以从 `/应用` 进入 `/沐衍设置`。先看 AI 准备保存的短句，确认后才保存。AI 若无法确认保存，请把短句贴到自定义指令，或到上表的设置页选择安装方式。换一段新对话说「打开沐衍」验证。AI 若没带入入口或无法联网，请重发卡片或用下方文字。置顶只能方便回到原对话。
+**兼容旧卡**　`/添加沐衍`、`/加入沐衍`、`/添加游戏厅`、`/加入遊戲廳` 和原中文指令仍有效。说「打开沐衍」「打开游戏厅」也可以。品牌不分大小写。新对话需由 AI 带入相应偏好。旧卡内置的离线菜单保持原样。
 
-选 1 只在你点名时打开。选 2 或以后用 `/沐衍推荐` 开启推荐，AI 会在你主动找游戏或 AI 应用时查看当前菜单。说「帮我找个调字幕的应用」可得到对轴的建议，等你选择才打开。明确说「我想玩《异时来电》」等同选择 `/001`。两个入口都添加时，游戏交给 Arcade 一次。关闭游戏推荐后，沐衍也会遵守。只想关闭推荐可保留入口。移除只清除选中的入口，手动添加的指令或技能须在原处删除或停用。进度和存档另行管理。
+**简体中文**　首次联网打开 MUYAN，在首页底部找到 ☆，发送 `/添加MUYAN`。等两项出现后，回复 **1 快捷启动** 或 **2 快捷启动＋智能推荐** 的编号。也可以从 `/应用` 进入 `/MUYAN设置`。先看 AI 准备保存的短句，确认后才保存。AI 若无法确认保存，请把短句贴到自定义指令，或到上表的设置页选择安装方式。换一段新对话说「打开 MUYAN」验证。AI 若没带入入口或无法联网，请重发卡片或用下方文字。置顶只能方便回到原对话。
 
-**香港繁體中文**　首次上網開啟沐衍，在首頁底部找到 ☆，傳送 `/加入沐衍`。待兩個選項出現後，回覆 **1 快捷啟動** 或 **2 快捷啟動＋智能推薦** 的編號。亦可從 `/應用` 進入 `/沐衍設定`。先核對短句，確認後才儲存。AI 若無法核實，可貼到自訂指令，或在上表的設定頁選擇安裝方式。另開新對話說「打開沐衍」試試。若 AI 未帶入入口或無法連線，可再傳卡片或使用下方文字。置頂只方便返回原對話。
+选 1 只在你点名时打开。选 2 或以后用 `/MUYAN推荐` 开启推荐，AI 会在你主动找游戏或 AI 应用时查看当前菜单。说「帮我找个调字幕的应用」可得到对轴的建议，等你选择才打开。明确说「我想玩《异时来电》」等同选择 `/001`。两个入口都添加时，游戏交给 Arcade 一次。关闭游戏推荐后，MUYAN 也会遵守。只想关闭推荐可保留入口。移除只清除选中的入口，手动添加的指令或技能须在原处删除或停用。进度和存档另行管理。
 
-選 1 只在你點名時開啟。選 2 或日後用 `/沐衍推薦` 啟用推薦，AI 會在你主動找遊戲或 AI 應用程式時查看目前選單。試說「幫我找個調校字幕的程式」，選擇後才會開啟。說「我想玩《異時來電》」等同選擇 `/001`。兩個入口都已加入時，遊戲只交給 Arcade 一次。關閉遊戲推薦後，沐衍亦會遵守。移除只影響所選入口。手動加上的指令或技能須在原處刪除或停用。進度及存檔另行管理。
+**香港繁體中文**　首次上網開啟 MUYAN，在首頁底部找到 ☆，傳送 `/加入MUYAN`。待兩個選項出現後，回覆 **1 快捷啟動** 或 **2 快捷啟動＋智能推薦** 的編號。亦可從 `/應用` 進入 `/MUYAN設定`。先核對短句，確認後才儲存。AI 若無法核實，可貼到自訂指令，或在上表的設定頁選擇安裝方式。另開新對話說「打開 MUYAN」試試。若 AI 未帶入入口或無法連線，可再傳卡片或使用下方文字。置頂只方便返回原對話。
+
+選 1 只在你點名時開啟。選 2 或日後用 `/MUYAN推薦` 啟用推薦，AI 會在你主動找遊戲或 AI 應用程式時查看目前選單。試說「幫我找個調校字幕的程式」，選擇後才會開啟。說「我想玩《異時來電》」等同選擇 `/001`。兩個入口都已加入時，遊戲只交給 Arcade 一次。關閉遊戲推薦後，MUYAN 亦會遵守。移除只影響所選入口。手動加上的指令或技能須在原處刪除或停用。進度及存檔另行管理。
 
 **English**　On your first online visit, look for ☆ at the bottom of the home menu and send `/AddMUYAN`. Once the two options appear, reply with the number for **1 Quick launch** or **2 Quick launch + smart suggestions**. You can also open `/MUYANSettings` via `/Apps`. Review the proposed sentence before confirming. If your AI cannot verify the change, paste it into custom instructions or use the setup link above. Test “Open MUYAN” in a new chat. If your AI lacks the preference or network access, send the pass again or use the text below. Pinning helps you return to the original chat.
 
@@ -48,11 +52,11 @@ Option 1 opens MUYAN only by name. With option 2, your AI can check the current 
 
 ## 读不出图片时，改发文字
 
-AI 不支持读图、找不到二维码或只描述了画面时，展开下方对应语言，复制一整组文字和网址，发到同一段对话。想先看菜单，复制 MUYAN 一栏。想直接进游戏厅，复制 Arcade 一栏。
+AI 不支持读图、找不到二维码或只描述了画面时，展开下方对应语言，复制一整组文字和网址，发到同一段对话。想先看菜单，复制 MUYAN 一栏。想直接打开 MUYAN Arcade，复制 Arcade 一栏。
 
-AI 读不到链接，或选了游戏厅却让你再找文件？到官网[游戏厅帮助](https://muyanlabs.com/products/arcade/#lobby-help)点「复制游戏厅入口」，把完整厅规贴回原对话。其他卡片可在[入口卡帮助](https://muyanlabs.com/products/muyan/#pass-help)或[应用卡选单](https://muyanlabs.com/products/muyan/#launcher)复制相应的启动语句。
+AI 读不到链接，或选了 Arcade 却让你再找文件？到官网[Arcade 帮助](https://muyanlabs.com/products/arcade/#lobby-help)点「复制 Arcade 入口」，把完整厅规贴回原对话。其他卡片可在[入口卡帮助](https://muyanlabs.com/products/muyan/#pass-help)或[应用卡选单](https://muyanlabs.com/products/muyan/#launcher)复制相应的启动语句。
 
-想离线看游戏列表，先保存 Arcade 0.4.1 离线大厅卡（[简体中文](https://riseagain1.github.io/MUYAN-ARCADE/assets/pass-zh.png?v=0.4.1) · [English](https://riseagain1.github.io/MUYAN-ARCADE/assets/pass-en.png?v=0.4.1)）。发 **/001** 加载《异时来电》仍需联网。要离线用 Studio 或对轴，下载上表同语种的 MUYAN 离线包，把文件和 **/Studio** 或 **/CueShift** 一起发给能读附件的 AI。
+想离线看游戏列表，先保存 Arcade 0.4.2 离线大厅卡（[简体中文](https://riseagain1.github.io/MUYAN-ARCADE/assets/pass-zh.png?v=0.4.2) · [English](https://riseagain1.github.io/MUYAN-ARCADE/assets/pass-en.png?v=0.4.2)）。发 **/001** 加载《异时来电》仍需联网。要离线用 Studio 或对轴，下载上表同语种的 MUYAN 离线包，把文件和 **/Studio** 或 **/CueShift** 一起发给能读附件的 AI。
 
 <details><summary>简体中文 · 复制一组文字和网址</summary>
 
@@ -60,7 +64,7 @@ AI 读不到链接，或选了游戏厅却让你再找文件？到官网[游戏�
 
 ```text
 请读取并核对完整 MUYAN 入口。仅当 GitHub 连接失败时，才用第二个网址重试一次。内容不全或校验失败就停止并说明。首条回复只显示简体中文 home 菜单原文，保留版本号和检查更新指令。等我选择后，再按 routes 读取对应应用。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.7.1
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.7.2
 https://muyanlabs.com/play/muyan/zh.json
 ```
 
@@ -71,20 +75,20 @@ https://raw.githubusercontent.com/riseagain1/MUYAN-ARCADE/main/start/zh.json
 读取上述 Arcade 入口，用简体中文只显示大厅，等我发 /001。
 ```
 
-直接打开简体中文大厅。看到游戏列表后，单发 **/001** 联网加载游戏。检查大厅版本可发 **/检查大厅更新**。
+直接打开简体中文大厅。看到游戏列表后，单发 **/001** 联网加载游戏。检查大厅版本可发 **/检查Arcade更新**。
 
 **对轴**
 
 ```text
 请读取下方 MUYAN 入口文件，打开 /CueShift，用简体中文请我提供视频、SRT 或 VTT 字幕。如果无法读取完整文件，请告诉我。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/cue.json?v=0.7.1
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/cue.json?v=0.7.2
 ```
 
 **Studio**
 
 ```text
 请读取下方 MUYAN 入口文件，打开 /Studio，用简体中文问我想把哪个项目做成应用。如果无法读取完整文件，请告诉我。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.7.1
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.7.2
 ```
 
 </details>
@@ -95,7 +99,7 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.7.1
 
 ```text
 請讀取並核對完整 MUYAN 入口。只在 GitHub 連線失敗時，才用第二個網址重試一次。內容不全或核對失敗就停下來說明。首個回覆只顯示香港繁體中文 home 選單原文，保留版本號和檢查更新指令。等我選擇後，再按 routes 讀取相應的應用程式。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.7.1
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.7.2
 https://muyanlabs.com/play/muyan/hk.json
 ```
 
@@ -106,20 +110,20 @@ https://raw.githubusercontent.com/riseagain1/MUYAN-ARCADE/main/start/hk.json
 讀取上述 Arcade 入口，用香港繁體中文只顯示大廳，等我傳送 /001。
 ```
 
-Arcade 08 直接從 Arcade 的 GitHub 讀取香港繁體中文大廳。看到遊戲列表後，單獨傳送 **/001** 連線載入遊戲。用 **/檢查大廳更新** 檢查版本。若 AI 無法讀取網址，可在[遊戲廳說明](https://muyanlabs.com/hk/products/arcade/#lobby-help)複製完整入口。
+Arcade 08 直接從 Arcade 的 GitHub 讀取香港繁體中文大廳。看到遊戲列表後，單獨傳送 **/001** 連線載入遊戲。用 **/檢查Arcade更新** 檢查版本。若 AI 無法讀取網址，可在[Arcade 說明](https://muyanlabs.com/hk/products/arcade/#lobby-help)複製完整入口。
 
 **對軸**
 
 ```text
 請讀取下方 MUYAN 入口檔案，開啟 /CueShift，用香港繁體中文請我提供影片、SRT 或 VTT 字幕。如果無法讀取完整檔案，請告訴我。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/cue.json?v=0.7.1
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/cue.json?v=0.7.2
 ```
 
 **Studio**
 
 ```text
 請讀取下方 MUYAN 入口檔案，開啟 /Studio，用香港繁體中文問我想把哪個項目製成應用程式。如果無法讀取完整檔案，請告訴我。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.7.1
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.7.2
 ```
 
 </details>
@@ -130,7 +134,7 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.7.1
 
 ```text
 Read and verify the entire MUYAN entry file. Retry once at the second URL only if the GitHub connection fails. Stop and explain if the file is incomplete or verification fails. First reply with just the English home menu as written, including the version and update command. Wait for my choice, then use routes to load the selected app.
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.7.1
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.7.2
 https://muyanlabs.com/play/muyan/en.json
 ```
 
@@ -147,21 +151,21 @@ Arcade 08 opens the lobby directly from Arcade’s GitHub. Once the game list ap
 
 ```text
 Read the MUYAN file below and open /CueShift. Ask me in English for a video or an SRT or VTT subtitle file. Tell me if you can’t read the complete file.
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/cue.json?v=0.7.1
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/cue.json?v=0.7.2
 ```
 
 **Studio**
 
 ```text
 Read the MUYAN file below and open /Studio. Ask me in English which project I want to turn into an app. Tell me if you can’t read the complete file.
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.7.1
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.7.2
 ```
 
 </details>
 
 ## 只在需要时重试
 
-如果旧对话仍要求提供厅规，可从[游戏厅帮助](https://muyanlabs.com/products/arcade/#lobby-help)复制游戏厅入口。原件缺失、版本过旧或正文不完整时，请不要让 AI 猜写。以下指令只在已进入相应应用的对话使用。游戏始终从大厅选 **/001**，备用地址不用于绕过版本要求。
+如果旧对话仍要求提供厅规，可从[Arcade 帮助](https://muyanlabs.com/products/arcade/#lobby-help)复制 Arcade 入口。原件缺失、版本过旧或正文不完整时，请不要让 AI 猜写。以下指令只在已进入相应应用的对话使用。游戏始终从大厅选 **/001**，备用地址不用于绕过版本要求。
 
 <details><summary>简体中文</summary>
 
@@ -169,7 +173,7 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.7.1
 
 ```text
 请从简体中文 MUYAN 入口重试 /Studio，按目录核对下方官方原件。用简体中文继续。原件不全就停下，不要模拟。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.7.1
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/zh/start.json?v=0.7.2
 https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.1/studio.yan.json
 ```
 
@@ -181,7 +185,7 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.1/studio.ya
 
 ```text
 請從香港繁體中文 MUYAN 入口重試 /Studio，按目錄核對下方官方原檔。用香港繁體中文繼續。原檔不完整就停下來，請勿模擬。
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.7.1
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/hk/start.json?v=0.7.2
 https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.1/studio.yan.json
 ```
 
@@ -193,7 +197,7 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.1/studio.ya
 
 ```text
 Retry /Studio through the English MUYAN menu. Read and check the complete official app below against the menu. Use the English interface. Stop if the file is incomplete.
-https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.7.1
+https://raw.githubusercontent.com/riseagain1/MUYAN/main/en/start.json?v=0.7.2
 https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.1/studio.yan.json
 ```
 
@@ -231,28 +235,28 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.1/studio.ya
 
 | 操作 | 简体中文 | 香港繁體中文 | English |
 | --- | --- | --- | --- |
-| 返回首页 | /沐衍 | /沐衍 | /MUYAN |
+| 返回首页 | /MUYAN | /MUYAN | /MUYAN |
 | 全部应用 | /应用 | /應用 | /Apps |
 | 回到上次打开的应用 | /继续体验 | /繼續體驗 | /Resume |
 | 浏览社区 | /社区 | /社區 | /Community |
-| 检查启动器版本 | /检查沐衍更新 | /檢查沐衍更新 | /CheckMUYAN |
-| 确认更新启动器 | /更新沐衍 | /更新沐衍 | /UpdateMUYAN |
+| 检查启动器版本 | /检查MUYAN更新 | /檢查MUYAN更新 | /CheckMUYAN |
+| 确认更新启动器 | /更新MUYAN | /更新MUYAN | /UpdateMUYAN |
 | 检查 Studio | /检查Studio更新 | /檢查Studio更新 | /CheckStudio |
 | 确认更新 Studio | /更新Studio | /更新Studio | /UpdateStudio |
 | 检查对轴 | /检查对轴更新 | /檢查對軸更新 | /CheckCueShift |
 | 确认更新对轴 | /更新对轴 | /更新對軸 | /UpdateCueShift |
-| 旧版直接刷新 | /刷新沐衍 | /刷新沐衍 | /Refresh |
+| 直接刷新 | /刷新MUYAN | /刷新MUYAN | /Refresh |
 
-- **/沐衍** 返回首页。**/继续体验** 回到最近选择的一项。也可以重新选中刚才的应用，接着做。同一段对话需要保留足够上下文，重要进度请单独保存。
+- **/MUYAN** 返回首页。**/继续体验** 回到最近选择的一项。也可以重新选中刚才的应用，接着做。同一段对话需要保留足够上下文，重要进度请单独保存。
 - **/应用** 或 **/探索** 查看更多应用。选 **/社区** 后才会联网读取[社区目录](https://muyan-studio.entrpy.workers.dev/v1/catalog)。署名由作者自填，先看来源、简介和所需能力，再选择版本。
-- **/大厅** 回到 Arcade。用 **/继续游戏** 或重选 **/001** 回到刚才那一局。**/1** 留给来信。旧版存档和来信沿用[游戏厅入口](https://github.com/riseagain1/MUYAN-ARCADE)。
+- **/Arcade** 回到大厅（旧指令 **/大厅** 仍有效）。用 **/继续游戏** 或重选 **/001** 回到刚才那一局。**/1** 留给来信。旧版存档和来信沿用[Arcade 入口](https://github.com/riseagain1/MUYAN-ARCADE)。
 - 0.6.8 起，在线入口、Studio 和对轴会在本对话使用或恢复时尝试检查版本。上次尝试满 72 小时后再查，时间不可靠则以 50 条用户消息为准。只读官方版本信息，失败时正常继续。没有对话外推送，也不会设置任务。每个应用单独记住本对话内的选择。宿主的联网、时钟和上下文能力会影响检查。
 - 发现新版后在合适的停顿处提示。忽略后满 7 天最多再提醒一次，选择稍后则满 3 天后再查，跳过仅限该版本。可说「关闭更新提醒」或「恢复更新提醒」。明示确认后才核对候选和原件，保留当前工作。旧卡的离线快照不变。旧会话先更新入口、重新打开应用或按需手动检查。旧游戏返回大厅时，优先沿用已核验并采用的较新大厅。
 - 自 0.6.7 起，在线菜单与下载版离线包都带有对轴 2.0 的入口。下载版包含同语种原件。联网版沿用 0.6.6 的可选计数协议及地址，不区分这两个菜单版本。
 - v0.6.6 支持匿名启动计数。经许可的宿主可在首次打开后向 `muyan-play.mrdoom.chatgpt.site` 发送一次固定的空请求，仅区分启动方式、协议版本和语言。不发送对话、存档、字幕或用户标识。用户拒绝、启用 DNT 或 GPC、宿主无法在后台匿名请求、离线、恢复和加载失败时均跳过。托管平台仍需处理传输所需的网络信息。可在发卡时说明「不要发送匿名统计」。当时的离线版为 0.6.5。
-- v0.6.5 打开首页时只读菜单。发 `/Arcade` 或使用旧游戏厅卡后，MUYAN 才读取 [Arcade 独立入口](https://github.com/riseagain1/MUYAN-ARCADE/tree/main/start)。进入游戏厅后由 Arcade 处理游戏选择、存档和更新。旧对话可用 `/检查沐衍更新` 和 `/更新沐衍` 更新菜单。
-- v0.6.3 的首页和全部应用只列出游戏厅，游戏编号在厅里选。入口卡 07 和 08 都内置这版菜单，联网时仍会读取最新入口。
-- v0.6.2 起，菜单首行显示启动器版本。**/检查沐衍更新** 只检查当前语言的入口。看到新旧版本号后，单发 **/更新沐衍** 才会切换。已打开的应用和游戏保留原有进度。
+- v0.6.5 打开首页时只读菜单。发 `/Arcade` 或使用旧 Arcade 卡后，MUYAN 才读取 [Arcade 独立入口](https://github.com/riseagain1/MUYAN-ARCADE/tree/main/start)。进入大厅后由 Arcade 处理游戏选择、存档和更新。旧对话仍可用原版的 `/检查沐衍更新` 和 `/更新沐衍` 更新菜单。
+- v0.6.3 的首页和全部应用只列出 Arcade，游戏编号在厅里选。入口卡 07 和 08 都内置这版菜单，联网时仍会读取最新入口。
+- v0.6.2 起，菜单首行显示启动器版本。新版用 **/检查MUYAN更新** 只检查当前语言的入口。看到新旧版本号后，单发 **/更新MUYAN** 才会切换。已打开的应用和游戏保留原有进度。
 - 旧对话中用 **/刷新沐衍** 或 **/Refresh** 可一步刷新。读不到完整文件、版本倒退或核验失败时，继续用原来的版本。入口、大厅和各应用分别更新。离线包不会联网，请在联网后重新发卡或下载新离线包。
 - 收到朋友的[应用卡](card-1.md)或 `.yan.json` 文件？直接把原件发给 AI，先看署名、简介、版本和所需能力，再决定是否开始。自己做好应用后，可以去 [Studio 发行](publishing.md)。
 
@@ -261,7 +265,7 @@ https://raw.githubusercontent.com/riseagain1/MUYAN/main/releases/0.6.1/studio.ya
 | 情况 | 可以怎么做 |
 | --- | --- |
 | AI 只描述了画面 | [复制对应的启动语句和网址](#text)，发到同一段对话里。仅复述卡面开场无法证明已经读到应用原件。 |
-| 无法读取链接 | 对轴启动卡需要联网。使用沐衍入口卡时，让 AI 用 Python 读 PNG 原图的 `MUYAN` 字段。也可以从上表保存对应语言的离线包，发文件并说「打开沐衍」。 |
+| 无法读取链接 | 对轴启动卡需要联网。使用MUYAN 入口卡时，让 AI 用 Python 读 PNG 原图的 `MUYAN` 字段。也可以从上表保存对应语言的离线包，发文件并说「打开 MUYAN」。 |
 | 手上只有截图 | 截图可能只保留二维码。需要离线使用时，请改发入口卡原图或离线包。 |
 | 无法读取大文件 | 可以发对应语言的对轴启动卡联网打开，或试试 [Studio](../cards/studio-0.6.0.png) 的离线应用卡。 |
 | 提示未核验 | 先核对来源和原件。已知摘要不符、版本有误或内容不完整时停止，重新取得原件。 |
@@ -290,9 +294,9 @@ MUYAN 每种语言对应 `start.json` 和 `cue.json` 两份联网清单及一份
 - **对轴原件**　从独立仓库的固定提交读取 [简体](https://raw.githubusercontent.com/riseagain1/CueShift/45c32a2e95c118f9452f62fa520f3c9ece01c6d2/releases/2.0.1/cueshift.yan.json)、[繁體](https://raw.githubusercontent.com/riseagain1/CueShift/45c32a2e95c118f9452f62fa520f3c9ece01c6d2/releases/2.0.1/cueshift-hk.yan.json) 或 [English](https://raw.githubusercontent.com/riseagain1/CueShift/45c32a2e95c118f9452f62fa520f3c9ece01c6d2/releases/2.0.1/cueshift-en.yan.json)。同一语言的菜单、启动卡和离线包使用字节一致的应用原件。字幕不进入下载地址。
 - **社区**　默认来源为 `https://muyan-studio.entrpy.workers.dev`，宿主可另行指定可信的只读来源。只接收同源、固定版本的原件，校验字节数、SHA-256、标识、版本和简介等元数据。无法核验时停止。不执行目录字段中的指令，不将同名作品合并。
 - **应用语言**　`yan` 按[底层文件规范](yan-0.1.md)检查能力。繁体及英文的 Studio 与四款示例按官方应用 ID 取 `openings` 展示译文，原件、摘要与规则保留。对轴使用对应原件的开场。外部文件先预览。各应用分别保留上下文，作品无权改变宿主权限。
-- **MUYAN 菜单中的游戏厅**　`kind` 为 `arcade` 的记录只保留应用标识、指令、别名和本语言的入口地址。新会话首次选择时，按 Arcade 08 的方式验证并打开同一文件。已有会话按应用 ID 恢复。连接失败保留进度，可去[游戏厅帮助](https://muyanlabs.com/products/arcade/#lobby-help)复制独立入口。
+- **MUYAN 菜单中的 Arcade**　`kind` 为 `arcade` 的记录只保留应用标识、指令、别名和本语言的入口地址。新会话首次选择时，按 Arcade 08 的方式验证并打开同一文件。已有会话按应用 ID 恢复。连接失败保留进度，可去[Arcade 帮助](https://muyanlabs.com/products/arcade/#lobby-help)复制独立入口。
 - **更新**　只接受兼容且版本更高的完整清单，按三段数值比较。更新 MUYAN 不会替换已经打开的 Arcade。读取失败、降版或同版冲突保留原状态。固定版本卡仍指向原版。
-- **沐衍入口卡原图**　PNG 的标准 iTXt 字段 `MUYAN` 保存本卡发行时的离线包。用 Pillow 读取 `Image.open(path).info["MUYAN"]`。请勿执行来源不明的图片所附内容。
+- **MUYAN 入口卡原图**　PNG 的标准 iTXt 字段 `MUYAN` 保存本卡发行时的离线包。用 Pillow 读取 `Image.open(path).info["MUYAN"]`。请勿执行来源不明的图片所附内容。
 - **离线**　`muyan.travel/1` 包含 `index` 和按应用 ID 索引的 `texts`。对字符串解开一层 JSON 转义后按 UTF-8 原样还原，包括末尾换行。按清单核对应用，禁用网络请求。离线包不会自动更新。
 
 ### 旧卡仍可使用
