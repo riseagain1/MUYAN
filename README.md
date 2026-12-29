@@ -14,7 +14,11 @@ MUYAN 是 Muyan Labs 做的应用入口。想玩游戏，去 Arcade 看看。想
 | 繁體中文 | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-hk.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-08-hk.png) | [對軸](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-hk.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-07-hk.png) | [travel.json](hk/travel.json) |
 | English | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-en.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-08-en.png) | [CueShift](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-en.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-07-en.png) | [travel.json](en/travel.json) |
 
-**MUYAN v0.6.8**　想看有没有新版，单发 **/检查沐衍更新**。看到可用版本后发 **/更新沐衍**，就能在这段对话里换到新版。旧菜单没有版本号时，先发 **/刷新沐衍**。不用重新下载卡片。
+**MUYAN v0.7.0**　想看有没有新版，单发 **/检查沐衍更新**。看到可用版本后发 **/更新沐衍**，就能在这段对话里换到新版。旧菜单没有版本号时，先发 **/刷新沐衍**。不用重新下载卡片。
+
+**下次直接说「打开沐衍」**　用 `/添加沐衍` 或打开[入口设置](https://muyanlabs.com/play/muyan/)，核对短句后再确认。只玩游戏也能[单独添加 Arcade](https://muyanlabs.com/play/arcade/)。能否在新对话唤起，取决于 AI 是否带入了已保存的偏好、自定义指令或已启用的技能。游戏进度要另存。
+
+默认只响应点名。另开 `/沐衍推荐` 后，说「帮我找个调字幕的应用」就可以从当前菜单找对轴。说「我想玩《异时来电》」则直接交给游戏厅。用 `/沐衍设置` 查看或更改选择。[三语指令与移除方法](docs/entry.md#shortcuts)
 
 在同一段对话里长期使用时，MUYAN、Studio 和对轴各自检查更新。距上次检查满 72 小时后，下一次使用时尝试查新。没有可靠时间时按每 50 条用户消息检查。联网可用且发现新版才提示。可直接回复「现在更新」「稍后提醒」「跳过此版本」，也可说「关闭更新提醒」。在对应应用中单发 `/检查Studio更新` 或 `/检查对轴更新` 可随时手查。
 
@@ -75,7 +79,7 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 05 系列原图仍可下载。入口卡有[简体](cards/muyan-pass-05-zh.png)、[繁體](cards/muyan-pass-05-hk.png)和 [English](cards/muyan-pass-05-en.png) 三版，对轴启动卡也保留了[简体](cards/cueshift-zh.png)、[繁體](cards/cueshift-hk.png)和 [English](cards/cueshift-en.png) 三版。
 
-入口卡原图内置离线快照，01 为 0.2.0，02 为 0.6.0，03 和 04 都是 0.6.1。05 和 06 内置同语种的 0.6.1 快照。07 和 08 都内置 0.6.3 离线菜单。上表单独提供 0.6.8 离线包。截图可能丢失快照。离线可用对轴、Studio 的本地功能和上面四个应用。MUYAN 离线包不含游戏厅。加载游戏、使用社区和公开发行需要联网。
+入口卡原图内置离线快照，01 为 0.2.0，02 为 0.6.0，03 和 04 都是 0.6.1。05 和 06 内置同语种的 0.6.1 快照。07 和 08 都内置 0.6.3 离线菜单。上表单独提供 0.7.0 离线包。截图可能丢失快照。离线可用对轴、Studio 的本地功能和上面四个应用。MUYAN 离线包不含游戏厅。加载游戏、使用社区和公开发行需要联网。
 
 原来的[对轴联网启动卡](cards/cueshift.png)仍通过兼容入口打开简体版。更早的[对轴双码卡](cards/archive/cueshift-my1-1.0.0.png)保留在归档中，仍可按 [MY1 离线卡](docs/card-1.md)读取。
 
@@ -91,7 +95,11 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 ## 香港繁體中文
 
-**MUYAN v0.6.8**　單獨傳送 **/檢查沐衍更新**。看到可用版本後，傳送 **/更新沐衍** 即可在這段對話裏更新選單。舊選單若未顯示版本號，可先傳送 **/刷新沐衍**。毋須重新下載卡片。
+**MUYAN v0.7.0**　單獨傳送 **/檢查沐衍更新**。看到可用版本後，傳送 **/更新沐衍** 即可在這段對話裏更新選單。舊選單若未顯示版本號，可先傳送 **/刷新沐衍**。毋須重新下載卡片。
+
+**下次直接說「打開沐衍」**　用 `/加入沐衍` 或到[入口設定](https://muyanlabs.com/hk/play/muyan/)，核對短句後再確認。只玩遊戲也可以[單獨加入 Arcade](https://muyanlabs.com/hk/play/arcade/)。新對話能否喚起入口，視乎 AI 有否帶入已儲存的偏好、自訂指令或已啟用的技能。遊戲進度須另存。
+
+預設只在點名時開啟。另開 `/沐衍推薦` 後，說「幫我找個調校字幕的程式」便可從目前選單找到對軸。說「我想玩《異時來電》」會直接交給遊戲廳。用 `/沐衍設定` 查看或更改選擇。[三語指令及移除方法](docs/entry.md#shortcuts)
 
 在同一段對話裏長期使用時，MUYAN、Studio 和對軸分別檢查更新。相隔 72 小時後，下次使用時嘗試檢查。沒有可靠時間則每 50 則用戶訊息檢查一次。連線成功並有新版才提示。可回覆「立即更新」「稍後提醒」「略過此版本」，也可以說「關閉更新提醒」。在程式內傳送 `/檢查Studio更新` 或 `/檢查對軸更新` 可手動檢查。
 
@@ -111,7 +119,11 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 ## English
 
-**MUYAN v0.6.8**　Send **/CheckMUYAN** to check for a new menu. If one is available, send **/UpdateMUYAN** to use it in this chat. If the old menu has no version number, send **/Refresh**. Keep your existing card.
+**MUYAN v0.7.0**　Send **/CheckMUYAN** to check for a new menu. If one is available, send **/UpdateMUYAN** to use it in this chat. If the old menu has no version number, send **/Refresh**. Keep your existing card.
+
+**Say “Open MUYAN” next time.** Send `/AddMUYAN` or open [MUYAN setup](https://muyanlabs.com/en/play/muyan/) and review the sentence before you confirm. Just want games? [Add Arcade separately](https://muyanlabs.com/en/play/arcade/). A fresh chat needs your AI to load the saved preference, custom instruction or enabled skill. Save game progress separately.
+
+By default, call MUYAN by name. Opt into `/MUYANSuggest` and try “Find an app for timing subtitles” to find CueShift in the current menu. “Play OTHERLINE” sends the game choice directly to Arcade. Use `/MUYANSettings` to review or change your choices. [Commands and removal](docs/entry.md#shortcuts)
 
 In a long chat, MUYAN, Studio and CueShift check independently on the next interaction after 72 hours, or every 50 user messages without a reliable clock. Only a verified newer version triggers an offer. Reply “Update now”, “Remind me later”, “Skip this version” or “Turn off update reminders”. Send `/CheckStudio` or `/CheckCueShift` in that app to check manually.
 
