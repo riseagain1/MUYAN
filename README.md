@@ -1,5 +1,21 @@
 # MUYAN
 
+## MUYAN v1.0.0 · 2026-12-31
+
+| 应用 · App | 公开版本 · Release | Build |
+| --- | --- | --- |
+| MUYAN | 1.0.0 | 0.7.7 |
+| Arcade | 1.0.0 | 0.4.9 |
+| Studio | 1.0.0 | 0.7.1 |
+| OTHERLINE | 1.1.0 | 27.2 |
+| CueShift | 2.1.0 | 2.0.3 |
+
+旧卡和存档继续按原编号读取。手动 /检查更新 只查当前应用，单独 /确认升级 才切换。Studio 的游戏和工具可在同一公开版本发布多次修复。
+
+舊卡及存檔仍然有效。手動 /檢查更新 後，單獨傳送 /確認升級 才會切換。
+
+Use /check-update in the active app, then /confirm-upgrade separately. Existing cards and saves retain their pinned builds. Studio apps can ship fixes under the same release label.
+
 **Your AI is the computer. MUYAN brings the apps.**
 
 MUYAN 是 Muyan Labs 做的应用入口。想玩游戏，去 MUYAN Arcade 看看。想让字幕跟上画面，用对轴。和 AI 一起做了个好用的工具，交给 Studio 印成卡，送给朋友。
@@ -14,7 +30,7 @@ MUYAN 是 Muyan Labs 做的应用入口。想玩游戏，去 MUYAN Arcade 看看
 | 繁體中文 | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-hk.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-08-hk.png) | [對軸](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-hk.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-07-hk.png) | [travel.json](hk/travel.json) |
 | English | [MUYAN](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/muyan-pass-08-en.png) | [Arcade](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/arcade-08-en.png) | [CueShift](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/cueshift-07-en.png) | [Studio](https://raw.githubusercontent.com/riseagain1/MUYAN/main/cards/studio-07-en.png) | [travel.json](en/travel.json) |
 
-**MUYAN v0.7.6**　在你正用的应用里单发 **/检查更新**。看到名称和新旧版本号后，想升级就发 **/确认升级**。在首页查 MUYAN，在大厅查 Arcade，接通《异时来电》后只查游戏。切换应用后需要重新检查。旧卡照用，旧菜单可先发 **/刷新沐衍**。
+**MUYAN v1.0**　在你正用的应用里单发 **/检查更新**。看到名称和新旧版本号后，想升级就发 **/确认升级**。在首页查 MUYAN，在大厅查 Arcade，接通《异时来电》后只查游戏。切换应用后需要重新检查。旧卡照用，旧菜单可先发 **/刷新沐衍**。
 
 **下次直接说「打开 MUYAN」**　首次打开联网首页，按菜单底部的 ☆ 提示发送 `/添加MUYAN`。选 **1 快捷启动** 或 **2 快捷启动＋智能推荐**，核对短句后再确认。也可打开[入口设置](https://muyanlabs.com/play/muyan/)。只玩游戏也能[单独添加 MUYAN Arcade](https://muyanlabs.com/play/arcade/)。能否在新对话唤起，取决于 AI 是否带入了已保存的偏好、自定义指令或已启用的技能。游戏进度要另存。
 
@@ -58,7 +74,7 @@ AI 读不到卡或链接时，去[Arcade 帮助](https://muyanlabs.com/products/
 
 只想发给朋友？可以在[网页上做快捷卡](https://muyanlabs.com/products/studio/#maker)，直接分享 PNG，快捷卡不用于公开发行。已有完整应用时，用 **/制卡** 取得原件，下载[离线制卡机](https://github.com/riseagain1/MUYAN/raw/refs/heads/main/studio/MUYAN-Issue.html)，在浏览器中打开，导入文件并保存 PNG。文件留在本机，持卡人能读到完整规则。
 
-[Studio 简体离线卡](cards/studio-0.6.0.png) · [Studio 应用文件](releases/0.7.0/studio.yan.json) · [制作指南](docs/studio.md) · [发行与管理](docs/publishing.md)
+[Studio 简体离线卡](cards/studio-0.6.0.png) · [Studio 应用文件](releases/0.7.1/studio.yan.json) · [制作指南](docs/studio.md) · [发行与管理](docs/publishing.md)
 
 ## 更多应用
 
@@ -79,7 +95,7 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 05 系列原图仍可下载。入口卡有[简体](cards/muyan-pass-05-zh.png)、[繁體](cards/muyan-pass-05-hk.png)和 [English](cards/muyan-pass-05-en.png) 三版，对轴启动卡也保留了[简体](cards/cueshift-zh.png)、[繁體](cards/cueshift-hk.png)和 [English](cards/cueshift-en.png) 三版。
 
-入口卡原图内置离线快照，01 为 0.2.0，02 为 0.6.0，03 和 04 都是 0.6.1。05 和 06 内置同语种的 0.6.1 快照。07 和 08 都内置 0.6.3 离线菜单。上表单独提供 0.7.6 离线包。截图可能丢失快照。离线可用对轴、Studio 的本地功能和上面四个应用。MUYAN 离线包不含 Arcade。加载游戏、使用社区和公开发行需要联网。
+入口卡原图内置离线快照，01 为 0.2.0，02 为 0.6.0，03 和 04 都是 0.6.1。05 和 06 内置同语种的 0.6.1 快照。07 和 08 都内置 0.6.3 离线菜单。上表单独提供 0.7.7 离线包。截图可能丢失快照。离线可用对轴、Studio 的本地功能和上面四个应用。MUYAN 离线包不含 Arcade。加载游戏、使用社区和公开发行需要联网。
 
 原来的[对轴联网启动卡](cards/cueshift.png)仍通过兼容入口打开简体版。更早的[对轴双码卡](cards/archive/cueshift-my1-1.0.0.png)保留在归档中，仍可按 [MY1 离线卡](docs/card-1.md)读取。
 
@@ -95,7 +111,7 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 ## 香港繁體中文
 
-**MUYAN v0.7.6**　在使用中的程式單獨傳送 **/檢查更新**。看到名稱和新舊版本後，想升級就傳送 **/確認升級**。在首頁查 MUYAN，在大廳查 Arcade，接通《異時來電》後只查遊戲。切換程式後須重新檢查。舊卡照用，舊選單可先傳送 **/刷新沐衍**。
+**MUYAN v1.0**　在使用中的程式單獨傳送 **/檢查更新**。看到名稱和新舊版本後，想升級就傳送 **/確認升級**。在首頁查 MUYAN，在大廳查 Arcade，接通《異時來電》後只查遊戲。切換程式後須重新檢查。舊卡照用，舊選單可先傳送 **/刷新沐衍**。
 
 **下次直接說「打開 MUYAN」**　首次開啟網上首頁，按選單底部的 ☆ 提示傳送 `/加入MUYAN`。選 **1 快捷啟動** 或 **2 快捷啟動＋智能推薦**，核對短句後再確認。亦可到[入口設定](https://muyanlabs.com/hk/play/muyan/)。只玩遊戲也可以[單獨加入 MUYAN Arcade](https://muyanlabs.com/hk/play/arcade/)。新對話能否喚起入口，視乎 AI 有否帶入已儲存的偏好、自訂指令或已啟用的技能。遊戲進度須另存。
 
@@ -121,7 +137,7 @@ Arcade 07 的[简体](cards/arcade-07-zh.png)、[繁體](cards/arcade-07-hk.png)
 
 ## English
 
-**MUYAN v0.7.6**　Send **/check-update** in the app you’re using. Review the name and both versions, then send **/confirm-upgrade** if you want to switch. Home checks MUYAN, the lobby checks Arcade and an active call checks only OTHERLINE. Check again after switching apps. Keep your card. Older menus still accept **/Refresh**.
+**MUYAN v1.0**　Send **/check-update** in the app you’re using. Review the name and both versions, then send **/confirm-upgrade** if you want to switch. Home checks MUYAN, the lobby checks Arcade and an active call checks only OTHERLINE. Check again after switching apps. Keep your card. Older menus still accept **/Refresh**.
 
 Use the same commands in a published Studio app to check its creator’s recommended release. Upgrading affects only this chat. Fixed cards keep their original version. Your old data stays intact. Offline files can’t check for updates.
 

@@ -1,5 +1,21 @@
 # 沐衍 Studio · 把做好的应用交给别人
 
+## MUYAN v1.0.0 · 2026-12-31
+
+| 应用 · App | 公开版本 · Release | Build |
+| --- | --- | --- |
+| MUYAN | 1.0.0 | 0.7.7 |
+| Arcade | 1.0.0 | 0.4.9 |
+| Studio | 1.0.0 | 0.7.1 |
+| OTHERLINE | 1.1.0 | 27.2 |
+| CueShift | 2.1.0 | 2.0.3 |
+
+旧卡和存档继续按原编号读取。手动 /检查更新 只查当前应用，单独 /确认升级 才切换。Studio 的游戏和工具可在同一公开版本发布多次修复。
+
+舊卡及存檔仍然有效。手動 /檢查更新 後，單獨傳送 /確認升級 才會切換。
+
+Use /check-update in the active app, then /confirm-upgrade separately. Existing cards and saves retain their pinned builds. Studio apps can ship fixes under the same release label.
+
 你和 AI 一起反复调整字幕，摸索出一套校时方法。把提前、推迟、校正和撤销的规则留下，删去片名与台词。朋友用[对轴启动卡](../cards/cueshift.png)联网打开应用，就能处理他自己的字幕。[查看这份应用的规则](https://raw.githubusercontent.com/riseagain1/CueShift/fc96ce56d017f110c3b1f08335cdb094ad0432c1/releases/1.0.0/cueshift.yan.json)
 
 同样的方法也能做出一趟会根据乘客选择改变终点的夜车。朋友拿到卡，第一句问的是他想重返哪一天。你说过什么、在哪一站下车，都留在你的对话里。
@@ -58,3 +74,10 @@
 | English | `/check-update` | `/confirm-upgrade` |
 
 更新 Studio 保留草稿，公开发行仍需单独授权。旧版对话可以使用 `/检查Studio更新` 和 `/更新Studio`。更新已发行的应用只影响当前对话，项目数据在本机副本上迁移，固定卡仍指向原版。旧卡不识别指令时，可在新版 MUYAN 中打开有可信发行来源的作品。[离线卡](../cards/studio-0.6.0.png)按卡内规则运行，不联网检查。
+
+## 维护更新 · Maintenance
+
+同一作品第一次发行用 Build 1.0.0。下一次只修正文案可用 Build 1.0.1，在两份原件的 entry.instructions 首行均写 MUYAN-RELEASE/1 1.0.0。公开版保持 v1.0。功能变化时作者独立决定公开版本。打开固定卡读原件，查看作者推荐版后单独确认更新。检查失败时保留原件和旧进度。
+
+香港繁體 · 只修字句可沿用公開版，遞增構建號，原有固定卡仍可開啟。
+English · Use the same first-line public label and a higher version for maintenance. The previous card still resolves to its own file. Confirm an update separately.
