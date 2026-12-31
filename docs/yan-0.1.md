@@ -97,3 +97,20 @@
 - `requires` 仍须包含 `text`，只允许原五种能力。可选的 `requiredExtra` 数组补充必需能力，缺任何一项便停止。`optional` 是能力名到降级说明的映射，每项非空，最多 500 个 UTF-16 码元。三处不得重复。扩展能力包括 `audio.input`、`video.input`、`video.output`、`file.output`、`image.output`、`code.execute`、`storage.write`、`storage.read`、`web.write`、`task.schedule`、`ui.interactive`、`audio.live`、`data.compute` 和 `api.call`。声明不授予执行、联网或写入权限。
 - 可选的 `migrations` 最多 64 段，每段从唯一的 `from` 到下一版本 `to`，不超过当前数据版本。`steps` 每段最多 64 步，仅访问数据对象的顶层字段。上例将偏移量改名并在缺少锁定状态时补上默认值。枚举例 `{"op":"map","key":"stage","values":{"1":"port"}}` 只接受已列值。一次性变更例 `{"op":"grant","when":"night","key":"trust","amount":2,"flag":"received"}` 仅在条件为真且标志未置真时对安全整数加值并置真。默认值与枚举结果只用字符串、布尔值或安全整数。不得执行代码。
 - 数据单独保存，最多 1 MiB。`format` 为 `muyan.state/1`，`project` 标识工程或局次，`stateVersion` 为数据版本，`data` 为对象。`source` 记录可信发行站 `origin`、作品号 `workId`、稿件 `id`、作品版本 `version` 和原始 `sha256`。迁移副本以 `previous` 保留原来源。用原件和发行回执核对来源，不能只核对标题。逐级转换副本，缺步骤、字段冲突、来源不符或尝试降级均停止，确认变化后才另存。无来源的旧数据先人工核对，保留原件。
+
+## 公开版本与构建号 · Public version and Build
+
+Yan 0.1 的 JSON 结构、编号地址和校验规则不变。version 是不可变的 Build，按三段整数递增。新应用从 1.0.0 开始。公开版本可独立选择，在 entry.instructions 的第一行声明，随后换行保留完整规则。例如
+
+```text
+MUYAN-RELEASE/1 1.0.0
+玩家选择一站后，给出下一条线索。
+```
+
+只允许一个首行声明，公开版本为三段非负十进制整数，每段至多九位，除 0 外无前导零。旧文件不含声明时按 version 展示，原件不改。可选的 @muyan/1 仍放在最后一行。应用、作者和发行站不因声明获得额外权限。数据格式只看 stateVersion。
+
+小修只增加 Build，公开版相同也可手动检查并确认。可感知的小改、功能和重大更改分别提升公开补丁、次版和主版。固定链接、去重、来源、校验、推荐版本、升级确认和存档迁移只认原有身份与 Build，不允许降级或同号换件。打开时用短版，检查更新列完整公开版，详情再列 Build。自动提醒不打扰对话。
+
+香港繁體：公開版本用於顯示。小修只增加構建號，手動檢查仍可更新。固定卡照舊讀取原件，保留資料副本。
+
+English: Keep version as the immutable, numerically increasing build. An optional first line MUYAN-RELEASE/1 x.y.z gives a public label. Without it the label is version. Keep the original identity, pins, digests and migration source. Maintenance builds may share a label. Check explicitly, confirm separately and migrate a copy. State schema versions stay independent.
